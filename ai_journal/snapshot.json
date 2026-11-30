@@ -24,10 +24,10 @@
   },
   "perp_open_interest": {
     "source": "hyperliquid",
-    "open_interest_btc": 35817.69,
-    "open_interest_usd": 2156941220,
-    "mark_price": 60220.0,
-    "volume_24h_usd": 3956346987
+    "open_interest_btc": 35787.39,
+    "open_interest_usd": 2158373207,
+    "mark_price": 60311.0,
+    "volume_24h_usd": 3960818956
   },
   "us_3m_tbill": 0.0416,
   "structured_data": {

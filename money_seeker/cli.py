@@ -65,6 +65,8 @@ def _cmd_backtest(args: argparse.Namespace) -> None:
         capital=args.capital,
         fee_rate=args.fee,
         geometric=args.geometric,
+        stop_low=args.stop_low,
+        stop_high=args.stop_high,
     )
     result = run_grid_backtest(df, config)
     bench = buy_and_hold(df, args.capital, args.fee)
@@ -93,9 +95,30 @@ def _cmd_backtest(args: argparse.Namespace) -> None:
 
     print(f"== {name} 网格区间 [{lower:,.2f}, {upper:,.2f}]，{args.grids} 格，"
           f"{'等比' if args.geometric else '等差'}")
+    if result.stats.get("stopped_at") is not None:
+        print(f"止损触发：{result.stats['stopped_at']}，之后全部持有现金")
     print("网格策略:\n" + _fmt(grid_stats))
     print("买入持有基准:\n" + _fmt(bench_stats))
     print(f"输出目录: {out.resolve()}  (收益曲线图 {png.name})")
+
+
+def _cmd_grid_plan(args: argparse.Namespace) -> None:
+    from .strategy import grid_plan
+
+    config = GridConfig(lower=args.lower, upper=args.upper, n_grids=args.grids, capital=args.capital,
+                        fee_rate=args.fee, geometric=True, stop_low=args.stop_low, stop_high=args.stop_high)
+    plan = grid_plan(config, args.price)
+    if args.price < args.lower or args.price > args.upper:
+        print(f"! 当前价 {args.price:,.0f} 不在区间 [{args.lower:,.0f}, {args.upper:,.0f}] 内："
+              "价格在区间下方时开网格等于立即满仓，在上方时只会挂买单。建议等价格回到区间并横盘后再开。")
+    with pd.option_context("display.float_format", "{:,.6g}".format, "display.width", 160):
+        print(plan.to_string(index=False))
+    buy_now = plan[plan["buy_price"] > args.price]
+    print(f"\n现在需要按市价买入 {buy_now['qty'].sum():.6f} BTC（约 {(buy_now['qty'] * args.price).sum():,.0f} USD）；"
+          f"每格间距约 {plan['spacing_pct'].mean():.2%}，一买一卖手续费约 {2 * args.fee:.2%}。")
+    if args.stop_low or args.stop_high:
+        print(f"止损：日收盘价跌破 {args.stop_low or '-'} 或涨破 {args.stop_high or '-'}，撤掉全部挂单并卖出全部网格持仓，之后不自动重开。")
+    print("网格的每次卖出都是短期资本利得；只用 BTC 仓位里的一小部分。")
 
 
 def _cmd_research(args: argparse.Namespace) -> None:
@@ -995,7 +1018,20 @@ def build_parser() -> argparse.ArgumentParser:
     b.add_argument("--fee", type=float, default=0.001, help="单边手续费率，默认 0.001")
     b.add_argument("--risk-free", type=float, default=0.0, help="年化无风险利率，默认 0")
     b.add_argument("--out-dir", default="output", help="结果输出目录")
+    b.add_argument("--stop-low", type=float, help="收盘价跌破它就全部卖出并停止")
+    b.add_argument("--stop-high", type=float, help="收盘价涨破它就全部卖出并停止")
     b.set_defaults(func=_cmd_backtest)
+
+    gp = sub.add_parser("grid-plan", help="区间网格的实盘挂单计划（每格买卖价、数量、止损）")
+    gp.add_argument("--lower", type=float, required=True)
+    gp.add_argument("--upper", type=float, required=True)
+    gp.add_argument("--grids", type=int, default=10)
+    gp.add_argument("--capital", type=float, required=True, help="投入网格的资金（USD）")
+    gp.add_argument("--price", type=float, required=True, help="当前价格")
+    gp.add_argument("--fee", type=float, default=0.0025, help="单边手续费率，默认 Kraken 挂单 0.0025")
+    gp.add_argument("--stop-low", type=float, help="收盘价跌破它就全部卖出并停止")
+    gp.add_argument("--stop-high", type=float, help="收盘价涨破它就全部卖出并停止")
+    gp.set_defaults(func=_cmd_grid_plan)
 
     r = sub.add_parser("research", help="多策略样本内选参 + 样本外检验（Coin Metrics 收盘价数据）")
     r.add_argument("--assets", nargs="+", default=["btc", "eth"],

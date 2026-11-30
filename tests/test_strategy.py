@@ -73,3 +73,33 @@ def test_metrics():
     assert np.isnan(sharpe_ratio(pd.Series([1.0, 1.0, 1.0])))
     s = summarize(eq)
     assert s["total_return"] == pytest.approx(0.2)
+
+
+def test_stop_low_sells_everything_and_stops():
+    # 150 开盘：175 那格立即买入；跌到 120 买入 125 那格；收盘 90 跌破止损 95：全部卖出并停止
+    df = bars([[150, 150, 150, 150], [150, 150, 90, 90], [90, 200, 90, 200]])
+    res = run_grid_backtest(df, GridConfig(100, 200, 4, capital=1000, fee_rate=0, stop_low=95))
+    stop = res.trades[res.trades["side"] == "stop"]
+    assert len(stop) == 1 and stop["price"].iloc[0] == 90
+    assert res.stats["stopped_at"] == df.index[1]
+    # 停止后价格涨到 200 也不再交易，权益不变
+    assert res.equity.iloc[2] == pytest.approx(res.equity.iloc[1])
+    assert (res.trades["date"] <= df.index[1]).all()
+
+
+def test_stop_high_and_validation():
+    df = bars([[150, 150, 150, 150], [150, 260, 150, 260]])
+    res = run_grid_backtest(df, GridConfig(100, 200, 4, capital=1000, fee_rate=0, stop_high=250))
+    assert res.stats["stopped_at"] == df.index[1]
+    with pytest.raises(ValueError):
+        GridConfig(100, 200, 4, stop_low=120)
+    with pytest.raises(ValueError):
+        GridConfig(100, 200, 4, stop_high=180)
+
+
+def test_grid_plan_marks_grids_above_price_for_immediate_buy():
+    from money_seeker.strategy import grid_plan
+    plan = grid_plan(GridConfig(100, 400, 2, capital=1000, fee_rate=0, geometric=True), price=150)
+    assert list(plan["buy_price"]) == pytest.approx([100, 200])
+    assert plan["action"].iloc[1].startswith("现在") and plan["action"].iloc[0].startswith("在买入价")
+    assert plan["qty"].iloc[0] == pytest.approx(5.0)

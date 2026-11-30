@@ -10,6 +10,8 @@
   就退化为逐根收盘价之间的走势，不做任何日内假设。
   价格向下穿过空仓格的下沿则买入，向上穿过持仓格的上沿则卖出。
 - 价格跑出区间后不再成交（网格“破网”），持仓随行情浮动。
+- 可选止损：K 线收盘价跌破 stop_low 或涨破 stop_high 时，按收盘价卖出全部持仓并永久停止
+  （用收盘价判断，避免被影线误触；停止后不自动重新进场）。
 """
 
 from __future__ import annotations
@@ -28,6 +30,8 @@ class GridConfig:
     capital: float = 10_000.0
     fee_rate: float = 0.001  # 单边手续费，Binance 现货默认 0.1%
     geometric: bool = False
+    stop_low: float | None = None   # 收盘价跌破它：全部卖出并停止
+    stop_high: float | None = None  # 收盘价涨破它：全部卖出并停止
 
     def __post_init__(self) -> None:
         if not 0 < self.lower < self.upper:
@@ -38,6 +42,10 @@ class GridConfig:
             raise ValueError("capital 必须为正")
         if not 0 <= self.fee_rate < 0.1:
             raise ValueError("fee_rate 需在 [0, 0.1) 内")
+        if self.stop_low is not None and not 0 < self.stop_low < self.lower:
+            raise ValueError("stop_low 需在 0 和 lower 之间")
+        if self.stop_high is not None and self.stop_high <= self.upper:
+            raise ValueError("stop_high 需高于 upper")
 
     def levels(self) -> np.ndarray:
         if self.geometric:
@@ -97,7 +105,11 @@ def run_grid_backtest(df: pd.DataFrame, config: GridConfig) -> BacktestResult:
     equity = np.empty(len(df))
     bars = df[["open", "high", "low", "close"]].to_numpy(dtype=float)
     prev_c = p0
+    stopped_at = None
     for t, (date, (o, h, l, c)) in enumerate(zip(df.index, bars)):
+        if stopped_at is not None:
+            equity[t] = cash
+            continue
         path = _bar_path(prev_c, o, h, l, c)
         prev_c = c
         for a, b in zip(path[:-1], path[1:]):
@@ -109,6 +121,15 @@ def run_grid_backtest(df: pd.DataFrame, config: GridConfig) -> BacktestResult:
                 for i in range(n):
                     if holding[i] and a < levels[i + 1] <= b:
                         trade(date, "sell", i, levels[i + 1])
+        if (config.stop_low is not None and c < config.stop_low) or (
+                config.stop_high is not None and c > config.stop_high):
+            if base > 0:
+                trades.append({"date": date, "side": "stop", "grid": -1, "price": c,
+                               "qty": base, "fee": base * c * fee})
+                cash += base * c * (1 - fee)
+                base = 0.0
+                holding[:] = False
+            stopped_at = date
         equity[t] = cash + base * c
 
     trades_df = pd.DataFrame(
@@ -118,7 +139,22 @@ def run_grid_backtest(df: pd.DataFrame, config: GridConfig) -> BacktestResult:
         equity=pd.Series(equity, index=df.index, name="equity"),
         trades=trades_df,
         config=config,
+        stats={"stopped_at": stopped_at},
     )
+
+
+def grid_plan(config: GridConfig, price: float) -> pd.DataFrame:
+    """实盘挂单计划：每格的买入价、卖出价、数量，以及按当前价需要立即买入的格子。"""
+    levels = config.levels()
+    per_grid = config.capital / (config.n_grids * (1 + config.fee_rate))
+    rows = []
+    for i in range(config.n_grids):
+        qty = per_grid / levels[i]
+        now = levels[i] > price
+        rows.append({"grid": i, "buy_price": levels[i], "sell_price": levels[i + 1], "qty": qty,
+                     "spacing_pct": levels[i + 1] / levels[i] - 1,
+                     "action": "现在按市价买入，并在卖出价挂卖单" if now else "在买入价挂买单"})
+    return pd.DataFrame(rows)
 
 
 def buy_and_hold(df: pd.DataFrame, capital: float, fee_rate: float = 0.001) -> pd.Series:

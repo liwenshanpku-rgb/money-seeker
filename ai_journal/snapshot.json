@@ -17,17 +17,17 @@
   "trend_rule_note": "200 日均线 ±3% 缓冲规则当前为 下跌模式",
   "perp_funding": {
     "source": "hyperliquid",
-    "avg_1d_annualized": 0.0708,
-    "avg_7d_annualized": 0.0317,
-    "avg_30d_annualized": 0.0693,
+    "avg_1d_annualized": 0.0698,
+    "avg_7d_annualized": 0.0296,
+    "avg_30d_annualized": 0.0688,
     "note": "两家交易所的资金费率公式都含每 8 小时 0.01% 的利率基准（年化约 11%）；长期低于它说明多头不拥挤，明显高于它说明多头拥挤"
   },
   "perp_open_interest": {
     "source": "hyperliquid",
-    "open_interest_btc": 37938.74,
-    "open_interest_usd": 2257165059,
-    "mark_price": 59495.0,
-    "volume_24h_usd": 4235421547
+    "open_interest_btc": 37517.89,
+    "open_interest_usd": 2236553867,
+    "mark_price": 59613.0,
+    "volume_24h_usd": 3967567818
   },
   "us_3m_tbill": 0.0416,
   "structured_data": {
@@ -44,7 +44,7 @@
         },
         {
           "date": "2026-11-17",
-          "total_musd": -141.1
+          "total_musd": -141.2
         },
         {
           "date": "2026-11-18",
@@ -56,19 +56,19 @@
         },
         {
           "date": "2026-11-23",
-          "total_musd": -94.3
+          "total_musd": -94.5
         },
         {
           "date": "2026-11-24",
-          "total_musd": -723.7
+          "total_musd": -724.5
         },
         {
           "date": "2026-11-25",
-          "total_musd": -375.9
+          "total_musd": -376.3
         }
       ],
-      "sum_last_5_days_musd": -1118.7,
-      "sum_last_10_days_musd": -1317.0
+      "sum_last_5_days_musd": -1120.1,
+      "sum_last_10_days_musd": -1318.5
     },
     "onchain": {
       "source": "coinmetrics community",

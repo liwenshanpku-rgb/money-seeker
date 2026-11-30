@@ -1,30 +1,32 @@
-日期: 2026-11-22   BTC: 61,271   趋势规则: DOWN
-模型建议仓位: 25%（采样 [25]）   置信度: medium
-执行仓位: 25%（上次 35%）
-判断: 从 35% 降到 25%。上周设的条件已经触发：11/20 收盘 58,799 跌破 6 万，当周 ETF 净流出约 12.5 亿美元，连续第三周超过 10 亿。宏观和风险资产都很弱：纳指一周跌约 10%，AI 板块大跌，12 月加息还在讨论是 25 还是 50 个基点。MSCI 将在 11/30 把 Strategy 移出指数，可能带来被动卖盘。暂时不降到 20% 以下：恐惧贪婪指数已经连续一周在 10–12，资金费率接近零，11/21 探到 55,100 后有空头回补，短线超卖明显。
+日期: 2026-11-29   BTC: 60,013   趋势规则: DOWN
+模型建议仓位: 25%（采样 [25]）   置信度: low
+执行仓位: 25%（上次 25%）
+判断: 维持 25%。本周 BTC 在 6 万附近横盘，上周设的三个调仓条件都没有触发：没有收盘站回 74,600 或 65,000，也没有跌破 52,000。偏空的一面：ETF 连续第四周大额净流出，11 月累计流出创纪录；10 月 PCE 偏热，12 月加息约 95% 已被定价。偏多的一面：美股出现 2022 年以来最好的一周，恐惧贪婪指数从 10 回升到 19，杠杆偏低。多空相互抵消，信息不足以支持调仓，按规则维持上次仓位。
 主要依据:
-  [bearish/high] 趋势与价格结构：11/22 收盘 61,271，200 日均线 72,385，比均线低 15.4%；50 日均线 76,762。7 日 -6.2%，30 日 -24.5%，距历史高点回撤 50.9%，30 日年化波动 47%。11/20 收盘 58,799；11/21 盘中最低约 55,100，是 2024 年 9 月以来最低，之后反弹到 6 万以上。方案 B 自 11/13 起为下跌模式。
-  [bearish/high] 美国现货 BTC ETF 资金流：11/16–11/20 一周净流出约 12.5 亿美元（Farside，经 Finwire/crypto.news）。这是连续第三周超过 10 亿美元，前两周分别约 12.8 亿和 10.7 亿美元。11/19 IBIT 单日流出 5.41 亿美元，是上市以来最大的单日流出。11 月至 11/20 累计净流出约 35.9 亿美元。快照里 bitbo 的数据：近 5 个交易日 -3.3 亿美元，近 10 个交易日 -8.2 亿美元（这个口径更新慢一些）。
-  [neutral/medium] 衍生品：11/20 全网爆仓约 15 亿美元。11/22 的 24 小时爆仓以空头为主，约 72%，即空头回补。Hyperliquid 资金费率 1 日年化 0.2%、7 日 4.9%，远低于约 11% 的利率基准，Coinglass 持仓加权资金费率约 5.5% 年化，杠杆已大幅出清。BTC 计价的持仓量从 11/12 的约 35.6 万 BTC 降到 11/19 的约 33 万 BTC，Hyperliquid 回升到 38,300 BTC。期权数据未能获取。
-  [bearish/medium] 链上与流动性：稳定币总供应 2,827 亿美元，30 日减少 5.99%（DefiLlama），连续一个月收缩。Coin Metrics 这次请求超时，MVRV 和活跃地址未能获取。上周 Checkmate 显示，抛售主要来自约 8 万附近买入的短期持有者，长期持有者没有大规模卖出；本周没有查到新的长期持有者数据。
-  [bearish/high] 宏观：11/13–11/20 纳指约 -10%、标普约 -8.6%，道指和标普进入回调，纳指抹去 2026 年全部涨幅。英伟达财报营收 1,158 亿美元、同比 +103%，好于预期，但股价反而下跌 12%–14%。10 年期美债一度到 5.15%，11/20 回落到约 4.92%。12 月议息会议在讨论加 25 还是 50 个基点。
-  [bearish/medium] 监管与重大事件：MSCI 宣布 11/30 收盘起把 Strategy 移出 MSCI USA 指数（新规针对非经营性的加密金库公司），Metaplanet 也受影响，跟踪指数的被动资金会卖出 MSTR，削弱这类公司继续融资买币的能力。11/18 MSTR 单日 -6.4%。没有查到新的交易所安全事件或监管利空。
-  [bullish/medium] 市场情绪：恐惧与贪婪指数（alternative.me）11/17–11/23 连续 7 天在 10–12，属于极度恐惧；有报道称盘中一度到 6。作为反向指标，短线严重超卖。但下跌趋势中，极度恐惧可以持续数周。
+  [bearish/high] 趋势与价格结构：11/29 收盘 60,013，200 日均线 71,669，现价比均线低 16.3%；50 日均线 73,420。7 日 -2.1%，30 日 -22.4%，距历史高点回撤 51.9%，30 日年化波动 46%。本周一度反弹到约 64,600，但在 6.5 万下方受阻回落，11/27 最低约 58,800。11 月全月约 -20%，连续七周下跌后，本周大致走平（CoinDesk）。方案 B 维持下跌模式。
+  [bearish/high] 美国现货 BTC ETF 资金流：截至 11/27 的一周净流出约 16.4 亿美元：周一 -5.7 亿、周二 -2.3 亿、周三 -4.5 亿、周五 -3.9 亿美元，周四感恩节休市（Tokenpost，只有这一个来源）。连续第四周净流出超过 10 亿美元，11 月累计约 -57.8 亿美元，超过 6 月 -45.1 亿美元的单月纪录。快照里 bitbo 的数据：近 5 个交易日 -11.3 亿美元，近 10 个交易日 -13.3 亿美元。
+  [neutral/medium] 衍生品：Hyperliquid 资金费率 1 日年化 5.1%、7 日 3.4%，低于约 11% 的利率基准；其他交易所在 -0.0005% 到 +0.008%/8 小时之间，杠杆偏低。永续合约持仓量约 416 亿–426 亿美元，略有回升；Hyperliquid 持仓量降到 35,800 BTC。24 小时爆仓只有约 0.7 亿–1.4 亿美元。期权持仓量 256 亿美元，看涨占 54%，最大的持仓在 12/25 到期。
+  [bearish/medium] 链上与流动性：稳定币总供应 2,805 亿美元，30 日减少 5.41%（DefiLlama），连续第二个月收缩。活跃地址 7 日均值 66.4 万，与 30 日均值 66.3 万基本持平。Coin Metrics 最新一天的 MVRV 为空值，30 天前是 1.427。有分析指出卖方成交量已连续 4 周高于平均，可能接近卖盘衰竭，但这一点没有核实。
+  [neutral/high] 宏观：11/25 公布的 10 月 PCE 同比约 3.8%，核心 3.3%（预期 3.2%），偏热。CME 和 Polymarket 定价 12/8–9 加息 25 个基点的概率约 95%–97%，1 月再加息约三分之二概率。10 年期美债从 11/13 的 5.15% 回落到约 4.91%–4.94%。美股出现 2022 年以来最好的一周，BTC 明显跑输（Bitcoin.com）。利空大多已被定价，风险偏好在回升，所以判为中性。
+  [neutral/low] 监管与重大事件：MSCI 11/30 收盘起把 Strategy 移出 MSCI USA 指数，这是已知事件，没有找到被动卖盘规模的新数据。World Liberty Financial 代币暴跌约 60%（Bloomingbit），影响局限在 WLFI 生态。没有查到新的交易所安全事件或重大监管变化。
+  [bullish/medium] 市场情绪：恐惧与贪婪指数（alternative.me）11/24–11/29 连续在 10–13 的极度恐惧区间，11/30 回升到 19。按反向指标看，情绪已连续两周处于极端，有利于阶段性见底，但还没有出现资金回流来确认。
 主要风险:
-  - 12 月议息加 50 个基点、AI 股继续下跌，或 11/30 Strategy 被移出 MSCI 后被迫减持：BTC 可能跌破 55,000，下探 50,000 和已实现价格（约 5.4 万）一带。
-  - 反方向：情绪极度恐惧、杠杆出清、空头回补已经出现，一旦 ETF 资金转为净流入，可能快速反弹到 6.5 万–7 万，25% 的仓位会少赚。
+  - 12/9 议息会议加息 25 个基点后，如果释放 1 月继续加息的信号，或者 ETF 第五周继续流出、跌破 55,000 的前低，可能下探 50,000 和已实现价格（约 5.4 万）一带。
+  - 反方向：美股已经强劲反弹，情绪处在极端，一旦 ETF 资金转为净流入，BTC 可能补涨到 65,000–70,000，25% 的仓位会少赚。
 改变决定的条件:
-  - 收盘重新站上约 74,600 美元（200 日均线上方 3%，方案 B 转回上涨模式）：回到 75%–85%。
-  - 收盘重新站上 65,000，且 ETF 连续 3 天净流入：回到 40%–50%。
+  - 收盘重新站上约 73,800 美元（200 日均线上方 3%，方案 B 转回上涨模式）：回到 75%–85%。
+  - 收盘站上 65,000，且 ETF 连续 3 天净流入：回到 40%–50%。
   - 收盘跌破 52,000，且 ETF 继续每周流出超过 10 亿美元：降到 10%–15%。
 建议 7 天后重新评估
 本次由 Claude Code 定时任务决策（使用订阅额度，无 API 费用）
+护栏调整:
+  ! 变化 +0 个百分点小于 10，维持 25%
 参考来源:
-  - Bitcoin plunges below $56,000 to two-year low (Share Talk) https://www.share-talk.com/bitcoin-plunges-below-56000-to-two-year-low-as-crypto-market-sell-off-intensifies/
-  - Bitcoin falls below $56,000 as Fear and Greed hits 6 (KuCoin) https://www.kucoin.com/news/flash/bitcoin-falls-below-56-000-as-fear-and-greed-index-hits-6
-  - Bitcoin and Ether ETFs shed $1.47B in weekly outflows (crypto.news) https://crypto.news/bitcoin-ether-etf-outflows-nov-16-20-2026/
-  - IBIT records biggest one-day outflow as funds lose $1.25B in a week (CEO Economy) https://ceoeconomy.com/article/ibit-record-outflow-bitcoin-etfs-week-nov-20
-  - Crypto ETF Week Nov 16-20, 2026 (cryptoetf.today) https://cryptoetf.today/en/news/crypto-etf-weekly-recap-2026-11-20
-  - Dow and S&P 500 enter correction, Nasdaq sinks 5% (Yahoo Finance) https://finance.yahoo.com/markets/live/stock-market-today-friday-november-19-dow-sp-500-nasdaq-anthropic-nvidia-141644188.html
-  - Week that Was 11/22/26: Stocks fall as Nvidia's cash flow doubles (Navera Research) https://naveraresearch.substack.com/p/week-that-was-nvidia-cash-flow-credit-spreads-november-22-2026
-  - Market Quick Take - Nvidia after earnings, 18 Nov 2026 (Saxo) https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---nvidia-tries-to-stabilize-after-strong-earnings---18-november-2026-18112026
+  - Bitcoin, rising with stocks, on course to end seven-week losing streak (CoinDesk) https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound
+  - Bitcoin price lags as Wall Street posts its best week since 2022 (Bitcoin.com) https://news.bitcoin.com/market-updates/bitcoin-price-lags-wall-street-best-week-since-2022/
+  - Bitcoin stays volatile as US sellers spark drop to $58,700 (Cointelegraph) https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound
+  - Bitcoin gives back weekly rebound; WLFI plunges 60% (Bloomingbit) https://en.bloomingbit.io/feed/news/125463
+  - Bitcoin needs to break 65K resistance (FX Leaders) https://www.fxleaders.com/news/2026/11/29/bitcoin-price-forecast-btc-needs-to-break-65k-resistance-for-a-comeback-as-fed-policy-weighs/
+  - Bitcoin ETFs post $1.64B weekly outflows as November sets negative record (Tokenpost) https://www.tokenpost.com/news/investing/64472
+  - Bitcoin ETF flows November 2026 (TFTC) https://www.tftc.io/bitcoin-etf-flows/november-2026
+  - Fed rate hike on Dec. 9 priced at 95% after 3.8% PCE (Pomegra) https://pomegra.io/news/fed-rate-hike-on-dec-9-priced-at-95-after-38-pce

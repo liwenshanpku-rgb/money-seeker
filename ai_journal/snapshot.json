@@ -1,33 +1,33 @@
 {
-  "as_of_close_utc": "2026-12-02",
-  "btc_close_usd": 58934.83,
+  "as_of_close_utc": "2026-12-03",
+  "btc_close_usd": 52853.16,
   "returns": {
-    "7d": -0.0252,
-    "30d": -0.2328,
-    "90d": -0.2748,
-    "365d": -0.3543
+    "7d": -0.1275,
+    "30d": -0.3176,
+    "90d": -0.3365,
+    "365d": -0.4343
   },
-  "sma50": 72009.07,
-  "sma200": 71368.3,
-  "pct_vs_sma200": -0.1742,
-  "realized_vol_30d_annualized": 0.4536,
-  "drawdown_from_all_time_high": -0.5272,
+  "sma50": 71432.49,
+  "sma200": 71245.28,
+  "pct_vs_sma200": -0.2582,
+  "realized_vol_30d_annualized": 0.5678,
+  "drawdown_from_all_time_high": -0.576,
   "all_time_high_in_data": 124658.54,
   "trend_rule_mode": "DOWN",
   "trend_rule_note": "200 日均线 ±3% 缓冲规则当前为 下跌模式",
   "perp_funding": {
     "source": "hyperliquid",
-    "avg_1d_annualized": 0.0885,
-    "avg_7d_annualized": 0.0521,
-    "avg_30d_annualized": 0.0663,
+    "avg_1d_annualized": 0.0576,
+    "avg_7d_annualized": 0.0568,
+    "avg_30d_annualized": 0.0651,
     "note": "两家交易所的资金费率公式都含每 8 小时 0.01% 的利率基准（年化约 11%）；长期低于它说明多头不拥挤，明显高于它说明多头拥挤"
   },
   "perp_open_interest": {
     "source": "hyperliquid",
-    "open_interest_btc": 38225.62,
-    "open_interest_usd": 2163952414,
-    "mark_price": 56610.0,
-    "volume_24h_usd": 3298303407
+    "open_interest_btc": 45266.56,
+    "open_interest_usd": 2404016700,
+    "mark_price": 53108.0,
+    "volume_24h_usd": 16935088735
   },
   "us_3m_tbill": 0.0422,
   "structured_data": {
@@ -35,57 +35,56 @@
       "source": "bitbo.io",
       "daily_total_musd": [
         {
-          "date": "2026-11-18",
-          "total_musd": 135.2
-        },
-        {
           "date": "2026-11-19",
           "total_musd": 0.0
         },
         {
           "date": "2026-11-23",
-          "total_musd": -90.1
+          "total_musd": -83.9
         },
         {
           "date": "2026-11-24",
-          "total_musd": -691.5
+          "total_musd": -643.4
         },
         {
           "date": "2026-11-25",
-          "total_musd": -359.1
+          "total_musd": -334.1
         },
         {
           "date": "2026-11-27",
-          "total_musd": -434.4
+          "total_musd": -404.2
         },
         {
           "date": "2026-11-30",
-          "total_musd": -450.2
+          "total_musd": -418.9
+        },
+        {
+          "date": "2026-12-01",
+          "total_musd": -271.7
+        },
+        {
+          "date": "2026-12-02",
+          "total_musd": 181.4
         }
       ],
-      "sum_last_5_days_musd": -2025.3,
-      "sum_last_10_days_musd": -1890.1
+      "sum_last_5_days_musd": -1247.5,
+      "sum_last_10_days_musd": -1974.8
     },
     "onchain": {
       "source": "coinmetrics community",
-      "as_of": "2026-12-02",
-      "mvrv": 1.116,
-      "mvrv_30d_ago": 1.42,
-      "active_addresses_7d_avg": 681431,
-      "active_addresses_30d_avg": 673241,
+      "as_of": "2026-12-03",
+      "mvrv": NaN,
+      "mvrv_30d_ago": 1.438,
+      "active_addresses_7d_avg": 710231,
+      "active_addresses_30d_avg": 679337,
       "note": "MVRV = 市值 / 已实现市值；历史上 >3 偏热，<1 是深度低估"
     },
     "stablecoins": {
       "source": "defillama",
-      "total_usd_bn": 280.3,
-      "change_30d_pct": -4.49
+      "total_usd_bn": 279.5,
+      "change_30d_pct": -4.47
     },
     "fear_greed": [
-      {
-        "date": "2026-11-27",
-        "value": 12,
-        "label": "Extreme Fear"
-      },
       {
         "date": "2026-11-28",
         "value": 10,
@@ -114,6 +113,11 @@
       {
         "date": "2026-12-03",
         "value": 13,
+        "label": "Extreme Fear"
+      },
+      {
+        "date": "2026-12-04",
+        "value": 6,
         "label": "Extreme Fear"
       }
     ]

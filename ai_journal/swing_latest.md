@@ -1,34 +1,34 @@
-【AI 波段】触发：24 小时 -12.8%、72 小时 -12.2%，盘中价 52,272
-日期: 2026-12-02   BTC: 58,935   趋势规则: DOWN
-模型建议仓位: 20%（采样 [20]）   置信度: low
+【AI 波段】触发：72 小时 -18.2%，盘中价 49,630
+日期: 2026-12-03   BTC: 52,853   趋势规则: DOWN
+模型建议仓位: 25%（采样 [25]）   置信度: low
 执行仓位: 25%（上次 25%）
-判断: 从 25% 小幅降到 20%。这次 24 小时 -12.8% 的主因是新的密码学/量子安全恐慌（NSA 要求立即迁移后量子加密、Cloudflare CEO 称 RSA 和椭圆曲线都受影响），叠加 12 月加息 50 基点的讨论和约 11 亿美元 BTC 多头爆仓。目前没有任何 secp256k1 被破解的证据，估值也已跌到已实现价格附近，所以只小幅降低尾部风险，不清仓。
+判断: 维持 25%，不追跌也不抄底。这次 72 小时 -18% 的主因仍是量子安全恐慌（NSA 加速后量子迁移的公告、早期聪时代币移动、AI 破解 RSA 的传言），叠加 AI 股抛售和 12/3 ETF 单日流出 7.16 亿美元；但没有任何 secp256k1 被破解的证据，Bitcoin Core 开发者已承诺 2027 年 1 月底前提出后量子方案，估值按已实现价格估算 MVRV 已跌破 1，恐惧贪婪指数跌到 6，杠杆出清和实现亏损创纪录，具有投降特征。上次设的减仓线（收盘跌破 48,000 且 ETF 流出）尚未触发。
 主要依据:
-  [bearish/high] 价格跌到 2024 年 8 月以来最低，逼近减仓线：盘中约 52,272，24 小时 -12.8%、72 小时 -12.2%，比上次波段决策（12/03 06:09）又跌 7.7%；12/02 收盘 58,935 已比 200 日均线 71,368 低 17.4%。CoinDesk：较 UTC 零点下跌 9.8%，为 2024 年 8 月以来最低。上次设的条件是日收盘跌破 52,000 且 ETF 周流出超过 10 亿，目前只是盘中接近，还没有收盘确认。
-  [neutral/medium] ETF：10 日连续流出后 12/02 小幅回流：CoinDesk：12/02 现货 BTC ETF 净流入 1.902 亿美元（IBIT +2.215 亿），结束了累计 41.8 亿美元的 10 个交易日连续流出；bitbo 数据 11/24–11/30 五日合计 -20.3 亿。12/03 当日流向未能获取。
-  [neutral/medium] 衍生品：大规模多头爆仓，隐含波动飙升：CoinGlass（经 Bitcoin.com）：24 小时全市场爆仓 17.7 亿美元，其中多头 16 亿，BTC 11.3 亿；CoinDesk：24 小时 18 亿、90.2% 为多头，单小时约 8.85 亿。CoinDesk 称看跌期权需求上升、短期隐含波动率接近 80%，认为抛售可能还没结束。杠杆出清偏中性：降低后续连环爆仓风险，但波动仍高。
-  [bullish/medium] 链上：价格跌破已实现价格附近：Coin Metrics 12/02 MVRV 1.116（收盘 58,935），推算已实现价格约 52,800；现价 52,272 意味着 MVRV 已在 1.0 左右，历史上属于深度低估区。CoinDesk 报 4 个休眠 17 年的钱包各移动 50 BTC（共 200 BTC），只看到标题。稳定币总量 2,803 亿美元，30 天 -4.5%。
-  [bearish/medium] 宏观：12 月加息 50 基点的讨论重新出现：CoinDesk 12/03 标题称 50 基点加息讨论重新出现；具体概率未能获取。12/04 非农，12/08–09 FOMC，12/10 公布 11 月 CPI。
-  [bearish/high] 事件：美国政府与 Cloudflare 的密码学警告：CoinDesk/Bitcoin.com 12/03：NSA 要求国家安全系统立即迁移到后量子密码，理由是前沿 AI 公司的未公开发现；NSA/CISA/白宫联合声明称这些发现影响部分密码学，但不构成立即且广泛的威胁。Cloudflare CEO 称应假设所有用 RSA 或椭圆曲线的系统都受影响。两篇报道都没有声称或演示 ECDSA/secp256k1 已被破解；Binance 的 Yi He 和 Coinbase 称没有立即威胁，但 Coinbase 说时间线不确定。这是难以定价的尾部风险。
-  [bullish/low] 情绪：极度恐惧并出现恐慌叙事：恐惧贪婪指数 12/03 为 13，11/27 起一直在 10–19（alternative.me）；媒体普遍用“crash/plunge”，有分析师喊到 38,000（Cointribune 等）。逆向指标偏多，但新的叙事风险让它的参考价值下降。
+  [bearish/high] 价格趋势：快照 12/03 收盘 52,853，低于 200 日均线 25.8%，下跌模式；距历史高点 -57.6%；12/04 盘中约 49,630–50,000，首次触及 5 万（2024 年 8 月以来最低，Cointelegraph/Yahoo 12/04），可能连续第 9 周下跌。
+  [bearish/medium] 现货 ETF 资金流：12/02 +1.8–1.9 亿美元终结 10 日连续流出，但 12/03 净流出 7.156 亿美元，为 5/27 以来最大（Yahoo、Bitcoin.com 12/04，主要来自 BlackRock、Fidelity）；快照近 5 日合计 -12.5 亿；11 月流出约 62 亿创纪录（The Block 12/01）。
+  [bullish/medium] 衍生品杠杆出清：Coinglass：BTC 12/03 爆仓超 17 亿美元，12/04 约 4.9 亿（多头 3.28 亿）；Glassnode 称 30 日多头爆仓占期货 OI 超 9%，为 2023 年以来最高；Hyperliquid 资金费率 1 日年化 5.8%，低于约 11% 的基准，多头不拥挤；OI 24 亿美元。
+  [bullish/medium] 链上估值与实现亏损：12/02 MVRV 1.116（价格 58,935），按已实现市值不变推算现价约 49,600 时 MVRV 约 0.94，低于 1 属深度低估区；12/03 数据缺失。Checkonchain 7 日均实现亏损创纪录 28 亿美元（Cointelegraph 12/04）；稳定币总量 2,795 亿，30 日 -4.5%（偏弱）。
+  [bearish/medium] 宏观与风险资产：Yahoo 12/04 行情：纳指 -2.56%、标普 -1.57%、NVDA 约 -8%，10 年期美债 5.01%，VIX 20.5；11 月非农 -6k（前值 +16.5 万），失业率 4.0%。12/08–09 FOMC 此前有加息讨论，最新 FedWatch 概率未能获取；就业转弱可能降低加息概率，但收益率仍在 5% 以上。
+  [bearish/high] 量子安全事件：NSA 呼吁加速后量子迁移（Google、Microsoft、Amazon、OpenAI 等 8 家支持）；Whale Alert 显示至少 2,300 枚 2011 年前的 BTC 移动，Chainalysis 称是从公钥暴露地址转到哈希隐藏地址；RSA-2048 被 AI 破解只是 X 上未证实传言，没有 secp256k1/ECDSA 被破解的证据。Bitcoin Core 开发者联合声明 2027 年 1 月底前起草后量子签名、脚本集成和新输出类型的提案（Cointelegraph 12/04）。叙事仍在发酵，是主要尾部风险。
+  [bullish/medium] 市场情绪：快照恐惧贪婪指数 12/04 为 6（12/03 为 13），CoinMarketCap 指数降到 4；连续三周处于极度恐惧，属于逆向偏多信号，但不能单独作为加仓依据。
 主要风险:
-  - 密码学恐慌扩大：若有可信的椭圆曲线攻击细节公开，或更多休眠旧钱包（含中本聪时期地址）大规模移动，BTC 可能出现非线性下跌
-  - 跌破 50,000 后止损盘与期权对冲叠加，测试 Bitfinex 提到的 47,200 一带，甚至分析师所说的 38,000
-  - 12/09 FOMC 加息 50 基点，压制所有风险资产
-  - 反向风险：如果警告被证实与比特币无关、恐慌消退，从已实现价格下方的反弹可能很快，低仓位会错过
+  - 量子叙事升级：出现可信的 ECDSA/secp256k1 攻击证据、或大量早期公钥暴露币被移动并卖出，可能引发新一轮恐慌
+  - 跌破 5 万心理关口后止损盘和 ETF 赎回加速，下探 4 万区间
+  - 12/08–09 FOMC 若加息 50 基点、10 年期美债继续上行，叠加 AI 股抛售拖累风险资产
+  - 反方向风险：已处投降区，若量子恐慌被澄清，可能快速反弹，25% 仓位会少赚
 改变决定的条件:
-  - 出现可信的 secp256k1/ECDSA 实际攻击证据，或早期 P2PK 地址大规模异动：降到 0%–10%
-  - 日收盘跌破 48,000 且 ETF 连续流出：降到 10%–15%
-  - 官方或主要研究机构澄清警告不涉及椭圆曲线、价格收回 58,000：回到 25%–30%
-  - MVRV 稳定在 1 以下、资金费率转负、ETF 连续一周净流入：分批加回 25%–30%
+  - 出现可信的 secp256k1/ECDSA 实际攻击证据：降到 0–10%
+  - 日线收盘跌破 48,000 且 ETF 继续单周净流出超 10 亿美元：降到 10–15%
+  - 量子担忧被权威澄清（不影响比特币椭圆曲线）并收盘站回 58,000：升到 30%
+  - MVRV 维持在 1 以下、资金费率转负、ETF 连续一周净流入：升到 30–35%
 建议 3 天后重新评估
 本次由 Claude Code 定时任务决策（使用订阅额度，无 API 费用）
 护栏调整:
-  ! 变化 -5 个百分点小于 10，维持 25%
+  ! 变化 +0 个百分点小于 10，维持 25%
 参考来源:
-  - Bitcoin (BTC) price hits two-year low as NSA, Cloudflare warnings stoke crypto security fears (CoinDesk) https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears
-  - Bitcoin Price Plunges to $52K as AI Encryption Fears Trigger $1.77B Crypto Rout (Bitcoin.com) https://news.bitcoin.com/market-updates/bitcoin-price-plunges-to-52k-as-ai-encryption-fears-trigger-1-77b-crypto-rout/
-  - BTC news: Below $57,000 as 50-basis-point Fed rate hike talk returns (CoinDesk) https://coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces
-  - Bitcoin Plunges to $52K as Long Liquidations Surpass $1 Billion (Cryptometer) https://www.cryptometer.io/news/bitcoin-plunges-to-52k-as-long-liquidations-surpass-1-billion/
-  - Bitcoin Plunges to $52,000 as Fear Grips the Crypto Market (Cointribune) https://www.cointribune.com/en/bitcoin-plunges-to-52000-as-fear-grips-the-crypto-market/
-  - Bitcoin Price Steadies After $8.1B Losses as Jobs Data, Fed Decision Loom: Bitfinex (Bitcoin.com) https://news.bitcoin.com/market-updates/bitcoin-price-steadies-8-1b-losses-jobs-data-fed-decision-loom-bitfinex/
+  - Cointelegraph: BTC tags $50K as developers pledge January quantum proposals https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals
+  - Yahoo Finance: Bitcoin falls to $50,000 as quantum fears and AI selloff hit crypto https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-50-000-quantum-123600191.html
+  - Bitcoin.com: Bitcoin price tests $50K as analysts say markets misreading quantum threats https://news.bitcoin.com/market-updates/bitcoin-price-tests-50k-analysts-warn-markets-misreading-quantum-threats/
+  - 24/7 Wall St: Why Bitcoin is down today as price falls to $50,000 https://247wallst.com/investing/2026/12/04/why-bitcoin-is-down-today-as-the-price-falls-to-50000-and-quantum-computing-fears-turn-to-satoshi-nakamotos-coins/
+  - The Block: Spot bitcoin ETFs worst month on record, $6.2B November outflows https://theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656
+  - TokenPost/AlphaMaven: Bitcoin long liquidations exceed 9% of futures OI https://alpha-maven.com/news/crypto/bitcoin-long-liquidations-exceed-9-of-futures-open-interest-tokenpost

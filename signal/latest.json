@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T08:13:59+00:00",
-  "as_of_close_utc": "2026-12-05",
-  "price": 43027.7,
+  "generated_at": "2026-12-07T01:15:54+00:00",
+  "as_of_close_utc": "2026-12-06",
+  "price": 46385.8,
   "price_source": "kraken XBTUSD 1d",
   "plan_b": {
     "mode": "DOWN",
     "mode_since": "2026-11-13",
     "switched_today": false,
     "target_pct": 50.0,
-    "sma": 70857.78,
-    "upper": 72983.51,
-    "lower": 68732.05,
-    "distance_to_switch": 0.696198,
+    "sma": 70702.31,
+    "upper": 72823.38,
+    "lower": 68581.24,
+    "distance_to_switch": 0.56995,
     "params": {
       "core": 0.5,
       "sma_days": 200,
@@ -29,7 +29,7 @@
     "decided_at": "2026-11-30T01:15:15+00:00",
     "confidence": "low",
     "stance": "维持 25%。本周 BTC 在 6 万附近横盘，上周设的三个调仓条件都没有触发：没有收盘站回 74,600 或 65,000，也没有跌破 52,000。偏空的一面：ETF 连续第四周大额净流出，11 月累计流出创纪录；10 月 PCE 偏热，12 月加息约 95% 已被定价。偏多的一面：美股出现 2022 年以来最好的一周，恐惧贪婪指数从 10 回升到 19，杠杆偏低。多空相互抵消，信息不足以支持调仓，按规则维持上次仓位。",
-    "age_days": 7,
+    "age_days": 8,
     "stale": false
   }
 }

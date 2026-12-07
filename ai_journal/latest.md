@@ -1,32 +1,32 @@
-日期: 2026-11-29   BTC: 60,013   趋势规则: DOWN
-模型建议仓位: 25%（采样 [25]）   置信度: low
-执行仓位: 25%（上次 25%）
-判断: 维持 25%。本周 BTC 在 6 万附近横盘，上周设的三个调仓条件都没有触发：没有收盘站回 74,600 或 65,000，也没有跌破 52,000。偏空的一面：ETF 连续第四周大额净流出，11 月累计流出创纪录；10 月 PCE 偏热，12 月加息约 95% 已被定价。偏多的一面：美股出现 2022 年以来最好的一周，恐惧贪婪指数从 10 回升到 19，杠杆偏低。多空相互抵消，信息不足以支持调仓，按规则维持上次仓位。
+日期: 2026-12-06   BTC: 46,429   趋势规则: DOWN
+模型建议仓位: 15%（采样 [15]）   置信度: low
+执行仓位: 15%（上次 25%）
+判断: 从 25% 降到 15%，执行上周预设的条件：收盘跌破 52,000，并且 ETF 单周净流出超过 10 亿美元。本周 BTC 从约 6 万跌到最低 4.08 万，12/6 收盘 46,429。估值和情绪已经到了历史极端（MVRV 0.83，恐惧贪婪指数 6），所以不降到 10% 以下，保留底仓防止踏空反弹。
 主要依据:
-  [bearish/high] 趋势与价格结构：11/29 收盘 60,013，200 日均线 71,669，现价比均线低 16.3%；50 日均线 73,420。7 日 -2.1%，30 日 -22.4%，距历史高点回撤 51.9%，30 日年化波动 46%。本周一度反弹到约 64,600，但在 6.5 万下方受阻回落，11/27 最低约 58,800。11 月全月约 -20%，连续七周下跌后，本周大致走平（CoinDesk）。方案 B 维持下跌模式。
-  [bearish/high] 美国现货 BTC ETF 资金流：截至 11/27 的一周净流出约 16.4 亿美元：周一 -5.7 亿、周二 -2.3 亿、周三 -4.5 亿、周五 -3.9 亿美元，周四感恩节休市（Tokenpost，只有这一个来源）。连续第四周净流出超过 10 亿美元，11 月累计约 -57.8 亿美元，超过 6 月 -45.1 亿美元的单月纪录。快照里 bitbo 的数据：近 5 个交易日 -11.3 亿美元，近 10 个交易日 -13.3 亿美元。
-  [neutral/medium] 衍生品：Hyperliquid 资金费率 1 日年化 5.1%、7 日 3.4%，低于约 11% 的利率基准；其他交易所在 -0.0005% 到 +0.008%/8 小时之间，杠杆偏低。永续合约持仓量约 416 亿–426 亿美元，略有回升；Hyperliquid 持仓量降到 35,800 BTC。24 小时爆仓只有约 0.7 亿–1.4 亿美元。期权持仓量 256 亿美元，看涨占 54%，最大的持仓在 12/25 到期。
-  [bearish/medium] 链上与流动性：稳定币总供应 2,805 亿美元，30 日减少 5.41%（DefiLlama），连续第二个月收缩。活跃地址 7 日均值 66.4 万，与 30 日均值 66.3 万基本持平。Coin Metrics 最新一天的 MVRV 为空值，30 天前是 1.427。有分析指出卖方成交量已连续 4 周高于平均，可能接近卖盘衰竭，但这一点没有核实。
-  [neutral/high] 宏观：11/25 公布的 10 月 PCE 同比约 3.8%，核心 3.3%（预期 3.2%），偏热。CME 和 Polymarket 定价 12/8–9 加息 25 个基点的概率约 95%–97%，1 月再加息约三分之二概率。10 年期美债从 11/13 的 5.15% 回落到约 4.91%–4.94%。美股出现 2022 年以来最好的一周，BTC 明显跑输（Bitcoin.com）。利空大多已被定价，风险偏好在回升，所以判为中性。
-  [neutral/low] 监管与重大事件：MSCI 11/30 收盘起把 Strategy 移出 MSCI USA 指数，这是已知事件，没有找到被动卖盘规模的新数据。World Liberty Financial 代币暴跌约 60%（Bloomingbit），影响局限在 WLFI 生态。没有查到新的交易所安全事件或重大监管变化。
-  [bullish/medium] 市场情绪：恐惧与贪婪指数（alternative.me）11/24–11/29 连续在 10–13 的极度恐惧区间，11/30 回升到 19。按反向指标看，情绪已连续两周处于极端，有利于阶段性见底，但还没有出现资金回流来确认。
+  [bearish/high] 趋势破位加速：12/6 收盘 46,429，7 日 -22.6%，30 日 -38.8%，比 200 日均线（70,763）低 34%。50 日均线已经跌破 200 日均线。30 日年化波动率 78%，距历史高点回撤 63%。
+  [bearish/high] ETF 持续大额净流出：截至 12/4 的一周净流出约 18 亿美元，IBIT 约占 85%：12/3 -7.16 亿，12/4 -5.36 亿（SoSoValue/Farside，见 Benzinga、TokenPost）。只有 12/2 一天净流入 1.58 亿。11 月流出创纪录（约 62 亿）。
+  [neutral/medium] 爆仓出清，资金费率回到基准：12/3 一小时内爆仓约 9.6 亿美元，当天合计约 18 亿；12/6 爆仓降到约 6.8 亿。Hyperliquid 资金费率 1 日年化 11%，7 日年化 8.8%，接近 11% 的基准，说明多头并不拥挤。持仓量 50,400 BTC。
+  [bullish/medium] MVRV 跌破 1，矿工承压：Coin Metrics 12/5 的 MVRV 为 0.827（30 天前 1.40）。MVRV 低于 1 意味着市值低于全网持币成本，历史上只在 2015、2018–19、2022 年的熊市底部区域出现，但可以在 1 以下停留数月。7 日活跃地址 77 万，高于 30 日均值 69 万，反映恐慌换手。稳定币总量 2,785 亿，30 天 -4%，资金在流出。
+  [bearish/medium] 宏观：12 月仍预期加息，AI 股走弱：12/4 非农 -6,000（预期 +9 万），10 年期美债从 5.07% 降到 5.01%。但交易员仍预期下周 FOMC 加息。纳指 12/4 跌约 2–2.7%，AI 股领跌。3 个月美债收益率 4.22%，持有现金的机会成本很低。
+  [bearish/high] 量子 / AI 密码学安全恐慌：12/2 NSA、CISA 与白宫网络办公室联合声明：AI 公司披露的发现引发对部分密码系统安全的疑问，但不构成立即、广泛的威胁。BTC 当天跌到约 5.2 万，并出现休眠钱包移动和巨鲸抛售。12/6 Anthropic 与 OpenAI 联合声明称不构成对公众的即时威胁，也不影响 NIST 后量子标准，BTC 反弹约 8–12% 到 4.6–4.7 万。这是新的结构性叙事风险，短期难以证伪。
+  [bullish/medium] 情绪极度恐惧：恐惧贪婪指数 12/4–12/7 在 6–9，是有记录以来的极低值区域。加密市场总市值一周跌约 20%。从反向指标看，这里常是阶段性低点附近，但不能单独作为加仓理由。
 主要风险:
-  - 12/9 议息会议加息 25 个基点后，如果释放 1 月继续加息的信号，或者 ETF 第五周继续流出、跌破 55,000 的前低，可能下探 50,000 和已实现价格（约 5.4 万）一带。
-  - 反方向：美股已经强劲反弹，情绪处在极端，一旦 ETF 资金转为净流入，BTC 可能补涨到 65,000–70,000，25% 的仓位会少赚。
+  - 下行：量子安全叙事继续发酵，或出现第二次官方 / 研究披露，跌破 40,800 低点后可能下探 35,000–38,000；FOMC 加息并配合偏鹰的指引。
+  - 上行（踏空）：MVRV<1 且情绪极端，历史上这里往后 6–12 个月回报很高。如果量子担忧被进一步澄清，可能出现急速空头回补，15% 的仓位会少赚很多。
+  - 降到 15% 正好接近本轮低点附近卖出，可能卖在阶段性底部。
 改变决定的条件:
-  - 收盘重新站上约 73,800 美元（200 日均线上方 3%，方案 B 转回上涨模式）：回到 75%–85%。
-  - 收盘站上 65,000，且 ETF 连续 3 天净流入：回到 40%–50%。
-  - 收盘跌破 52,000，且 ETF 继续每周流出超过 10 亿美元：降到 10%–15%。
+  - 收盘站上 52,000，且 ETF 连续 3 天净流入：回到 25%–30%。
+  - 收盘站上 60,000（收复本周跌幅起点），且量子安全问题没有新的负面进展：回到 40% 左右。
+  - 收盘跌破 40,000，或出现可信的、针对 BTC 签名算法的实际攻击报告：降到 5%–10%。
+  - MVRV 回升到 1 以上，且 ETF 一周净流入：考虑逐步加仓。
 建议 7 天后重新评估
 本次由 Claude Code 定时任务决策（使用订阅额度，无 API 费用）
-护栏调整:
-  ! 变化 +0 个百分点小于 10，维持 25%
 参考来源:
-  - Bitcoin, rising with stocks, on course to end seven-week losing streak (CoinDesk) https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound
-  - Bitcoin price lags as Wall Street posts its best week since 2022 (Bitcoin.com) https://news.bitcoin.com/market-updates/bitcoin-price-lags-wall-street-best-week-since-2022/
-  - Bitcoin stays volatile as US sellers spark drop to $58,700 (Cointelegraph) https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound
-  - Bitcoin gives back weekly rebound; WLFI plunges 60% (Bloomingbit) https://en.bloomingbit.io/feed/news/125463
-  - Bitcoin needs to break 65K resistance (FX Leaders) https://www.fxleaders.com/news/2026/11/29/bitcoin-price-forecast-btc-needs-to-break-65k-resistance-for-a-comeback-as-fed-policy-weighs/
-  - Bitcoin ETFs post $1.64B weekly outflows as November sets negative record (Tokenpost) https://www.tokenpost.com/news/investing/64472
-  - Bitcoin ETF flows November 2026 (TFTC) https://www.tftc.io/bitcoin-etf-flows/november-2026
-  - Fed rate hike on Dec. 9 priced at 95% after 3.8% PCE (Pomegra) https://pomegra.io/news/fed-rate-hike-on-dec-9-priced-at-95-after-38-pce
+  - Bitcoin falls to 28-month low of $52K on quantum, AI security fears (Cointelegraph via TradingView) https://www.tradingview.com/news/cointelegraph:9aa8f5818094b:0-bitcoin-falls-to-28-month-low-of-52k-on-quantum-ai-security-fears/
+  - Crypto Market Today, Dec. 6: Crypto Rally as OpenAI and Anthropic Calm Crypto Security Fears (Motley Fool) https://www.fool.com/coverage/stock-market-today/2026/12/06/crypto-market-today-dec-6-crypto-rally-as-openai-and-anthropic-calm-crypto-security-fears/
+  - Global Crypto Morning Brief: Bitcoin Rebounds Above $46,000 after Saturday's $40,833 Low https://thelibraryestate.com/cryptocurrency-markets-global-crypto-morning-brief-bitcoin-rebounds-above-46000-on-sunday-as-liquidations-shrink-to-677-million-after-saturdays-40833-low-dec-6-2026/
+  - Bitcoin ETFs Lose $716M as IBIT, FBTC Lead Fresh Exodus (Benzinga) https://www.benzinga.com/etfs/specialty-etfs/26/12/63870893/bitcoin-etfs-lose-716m-as-ibit-fbtc-etfs-lead-fresh-exodus-where-are-the-dip-buyers
+  - BlackRock's IBIT sees $528.35 million exit (TokenPost) https://www.tokenpost.com/news/investing/69112
+  - BlackRock's IBIT Drives Bitcoin ETF Outflows to $1.80B (Coinotag) https://en.coinotag.com/bitcoin-etf-outflows-1-80b-second-largest-week-ibit
+  - Nvidia and other AI stocks drag down Wall Street (ADN/AP) https://www.adn.com/business-economy/2026/12/04/nvidia-other-ai-stocks-drag-down-wall-street-even-as-most-stocks-rise/
+  - Stocks Fall at Midday as Jobs Miss Meets Tech Jitters; Treasury Yields Drop (Hyperdash) https://hyperdash.com/news/stocks-fall-at-midday-as-jobs-miss-meets-tech-jitters-treasury-yields-drop

@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T14:52:48+00:00",
-  "as_of_close_utc": "2026-12-09",
-  "price": 50430.0,
+  "generated_at": "2026-12-11T15:51:06+00:00",
+  "as_of_close_utc": "2026-12-10",
+  "price": 46866.6,
   "price_source": "kraken XBTUSD 1d",
   "plan_b": {
     "mode": "DOWN",
     "mode_since": "2026-11-13",
     "switched_today": false,
     "target_pct": 50.0,
-    "sma": 70279.51,
-    "upper": 72387.89,
-    "lower": 68171.12,
-    "distance_to_switch": 0.435413,
+    "sma": 70128.91,
+    "upper": 72232.78,
+    "lower": 68025.05,
+    "distance_to_switch": 0.541242,
     "params": {
       "core": 0.5,
       "sma_days": 200,
@@ -29,7 +29,7 @@
     "decided_at": "2026-12-07T01:16:59+00:00",
     "confidence": "low",
     "stance": "从 25% 降到 15%，执行上周预设的条件：收盘跌破 52,000，并且 ETF 单周净流出超过 10 亿美元。本周 BTC 从约 6 万跌到最低 4.08 万，12/6 收盘 46,429。估值和情绪已经到了历史极端（MVRV 0.83，恐惧贪婪指数 6），所以不降到 10% 以下，保留底仓防止踏空反弹。",
-    "age_days": 4,
+    "age_days": 5,
     "stale": false
   }
 }

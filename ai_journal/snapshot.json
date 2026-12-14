@@ -17,17 +17,17 @@
   "trend_rule_note": "200 日均线 ±3% 缓冲规则当前为 下跌模式",
   "perp_funding": {
     "source": "hyperliquid",
-    "avg_1d_annualized": 0.0271,
-    "avg_7d_annualized": 0.0613,
-    "avg_30d_annualized": 0.0588,
+    "avg_1d_annualized": 0.0408,
+    "avg_7d_annualized": 0.0622,
+    "avg_30d_annualized": 0.0594,
     "note": "两家交易所的资金费率公式都含每 8 小时 0.01% 的利率基准（年化约 11%）；长期低于它说明多头不拥挤，明显高于它说明多头拥挤"
   },
   "perp_open_interest": {
     "source": "hyperliquid",
-    "open_interest_btc": 42463.82,
-    "open_interest_usd": 2015375450,
-    "mark_price": 47461.0,
-    "volume_24h_usd": 1992123605
+    "open_interest_btc": 45705.12,
+    "open_interest_usd": 2132829635,
+    "mark_price": 46665.0,
+    "volume_24h_usd": 2118220422
   },
   "us_3m_tbill": 0.0425,
   "structured_data": {
@@ -35,41 +35,49 @@
       "source": "bitbo.io",
       "daily_total_musd": [
         {
-          "date": "2026-11-27",
-          "total_musd": -0.1
-        },
-        {
           "date": "2026-11-30",
-          "total_musd": -381.1
+          "total_musd": -374.5
         },
         {
           "date": "2026-12-01",
-          "total_musd": -244.6
+          "total_musd": -240.4
         },
         {
           "date": "2026-12-02",
-          "total_musd": 163.3
+          "total_musd": 160.5
         },
         {
           "date": "2026-12-03",
-          "total_musd": -214.6
+          "total_musd": -210.9
         },
         {
           "date": "2026-12-07",
-          "total_musd": 636.7
+          "total_musd": 625.7
         },
         {
           "date": "2026-12-08",
-          "total_musd": 138.9
+          "total_musd": 136.5
+        },
+        {
+          "date": "2026-12-09",
+          "total_musd": 81.4
+        },
+        {
+          "date": "2026-12-10",
+          "total_musd": -46.8
+        },
+        {
+          "date": "2026-12-11",
+          "total_musd": 4.6
         }
       ],
-      "sum_last_5_days_musd": 479.7,
-      "sum_last_10_days_musd": 98.5
+      "sum_last_5_days_musd": 801.4,
+      "sum_last_10_days_musd": 136.1
     },
     "onchain": {
       "source": "coinmetrics community",
       "as_of": "2026-12-13",
-      "mvrv": NaN,
+      "mvrv": 0.937,
       "mvrv_30d_ago": 1.267,
       "active_addresses_7d_avg": 658618,
       "active_addresses_30d_avg": 691476,

@@ -1,35 +1,33 @@
-【AI 波段】触发：24 小时 -6.8%，盘中价 47,470
-日期: 2026-12-09   BTC: 50,433   趋势规则: DOWN
-模型建议仓位: 20%（采样 [20]）   置信度: medium
-执行仓位: 25%（上次 25%）
-判断: 从 25% 小幅降到 20%。这次 24 小时 -6.8% 主要是宏观驱动：12/9 美联储加息 25 基点到 4.00%–4.25%，并暗示 2027 年再加两次；12/10 公布的 11 月 CPI 同比 3.7%，美股和美债同时承压。这是一个新出现、方向明确的利空，但 ETF 资金已连续转为净流入、估值处在历史极低，所以只小幅降低风险，不清仓也不抄底。
+【AI 波段】触发：24 小时 -6.6%，盘中价 44,287
+日期: 2026-12-14   BTC: 45,740   趋势规则: DOWN
+模型建议仓位: 15%（采样 [15]）   置信度: low
+执行仓位: 15%（上次 25%）
+判断: 从 25% 降到 15%，和每周决策的仓位对齐。这次 24 小时 -6.6%（约 44,300 美元）没有新的突发利空，是宏观收紧的延续：美元指数升到 105.9、美股走弱，加上约 3.2 亿美元多头爆仓。12/9 冲上 5.1 万的反弹已回吐约 76%，说明上周的反弹主要靠空头回补、新买盘不足。估值（MVRV 0.90）和情绪（恐惧贪婪 5）都在历史极端，杠杆也已大幅出清，所以不清仓、保留 15% 底仓防踏空。
 主要依据:
-  [bearish/high] 价格趋势：12/9 收盘 50,433，比 200 日均线 70,340 低 28.3%，趋势规则为下跌模式；30 天 -33%，自高点回撤约 60%。12/10 盘中跌到约 47,470，跌掉 12/7–12/9 的反弹（CoinGlass 24 小时区间 47,464–51,104），已连续 9 周收阴（Bitcoin Magazine）。
-  [bullish/medium] 美国现货 ETF 资金流转为净流入：bitbo：12/7 +6.45 亿美元，12/8 +1.41 亿美元，最近 5 个交易日合计 +4.86 亿美元（但 10 个交易日合计仍是 -2.69 亿美元）；KuCoin 快讯称 12/9 净流入约 1.52 亿美元，FBTC 流入 1.99 亿美元，IBIT 流出 1.35 亿美元（未经 Farside 核实）。
-  [neutral/low] 衍生品杠杆不拥挤，这次是多头爆仓：Hyperliquid 资金费率：1 日年化 1.6%，7 日 8.4%，都低于约 11% 的利率基准，多头不拥挤；未平仓约 4.38 万 BTC（约 21 亿美元）。CoinGlass：24 小时爆仓中多头约 2.0 亿美元，占 67%；12/4 CoinGlass 全市场期货未平仓约 402 亿美元（cryptonomist）。
-  [neutral/medium] 估值深度低估，但长期持有者在集中卖出：Coin Metrics：12/9 MVRV 为 0.982（30 天前 1.394），历史上 <1 属于深度低估；7 日均活跃地址 77.0 万，高于 30 日均值 69.7 万。但 Glassnode（经 CryptoSlate 转述）显示 12/3–12/5 长期持有者向交易所转入 9.9 万 BTC，为历史上最大的三日转入量；长期持有者已实现价格约 47,800，现价就在这一位置附近。稳定币总量 2,808 亿美元，30 天 -2.9%。
-  [bearish/high] 美联储加息叠加 CPI 偏高，美债收益率接近 5%：Decrypt（12/10）：美联储 12/9 加息 25 基点至 4.00%–4.25%，为今年第二次；点阵图预计 2027 年再加息两次，PCE 要到 2029 年才回到 2%。11 月 CPI 同比 3.7%，核心 2.9%；2 年期美债收益率约 4.8%，10 年期 4.97%；标普 500 盘中跌 2%，道指跌 1,100 多点，纳指跌 1.8%；AI 基建融资担忧（Nscale 暂停西弗吉尼亚项目）；布伦特原油超过 90 美元。
-  [bullish/low] 量子安全恐慌在缓解：The Block（12/8）：开发者公布后量子升级的新输出类型方案，由 BlackRock、Fidelity Digital Assets、Coinbase、Strategy 等组成的 Bitcoin Security Consortium 承诺支持；Blockstream（12/5）发布基于哈希的签名方案；开发者承诺 2027 年 1 月底前提出草案。仍没有 secp256k1 被破解的证据。
-  [bullish/low] 情绪极度恐惧：恐惧与贪婪指数 12/4–12/10 一直在 5–9，12/9 和 12/10 都是 5（极度恐惧），属于逆向偏多信号；Decrypt 引用的预测市场显示，市场认为年底前跌到 45,000 的概率约 76%，主流叙事是继续下探。
+  [bearish/high] 价格趋势：反弹失败，重回下跌：12/14 收盘 45,740，比 200 日均线 69,622 低 34%，均线规则为下跌模式；30 日 -28.7%，90 日 -39.5%。12/5 收 43,079 → 12/9 收 50,433 的反弹，到 12/15 盘中约 44,300 已回吐约 76%（NewsBTC 12/15）。下一个参考位是 12 月初低点约 4.08–4.1 万。
+  [neutral/medium] ETF 资金流：上周小幅净流入，但周五转为流出：The Block 12/12：截至 12/11 的一周净流入 5.71 亿美元，结束连续 6 周净流出；但 12/11 单日流出约 1.97 亿（FBTC -1.21 亿、IBIT -0.76 亿），12 月至今仍净流出 8.05 亿，总资产 545 亿为 2024 年 9 月以来最低。快照（bitbo）近 5 日 +7.59 亿、近 10 日 +1.29 亿。资金没有持续回流。
+  [neutral/medium] 衍生品：杠杆大幅出清，多头仍在被清算：crypto.news 12/15：24 小时 BTC 期货爆仓 3.34 亿美元，其中多头 3.18 亿（约 95%）；CryptoQuant 12/14：Binance BTC 未平仓合约从 150 亿峰值降到 56.9 亿（-62%）。Hyperliquid 资金费率年化 1 日 6.95%、7 日 5.9%，低于约 11% 的基准，多头不拥挤。NewsBTC：90 日期货主动成交量差持续偏卖方，12/14 前 24 小时卖方多 13,460 BTC。杠杆风险已低，但主动卖压仍在。
+  [bullish/medium] 链上估值：MVRV 跌破 1，处于历史低估区：Coin Metrics 12/14：MVRV 0.899（30 天前 1.188），市值低于已实现市值，历史上属于深度低估；7 日平均活跃地址 65.3 万，低于 30 日平均 69.4 万，需求仍偏弱。DefiLlama 稳定币总供应 2,808 亿，30 天 -1.9%，场外新增购买力在收缩。
+  [bearish/high] 宏观：美联储加息周期 + 美元走强：12/9 美联储加息 25 基点到 4.00%–4.25%，点阵图暗示 2027 年再加两次；市场对 1 月再加息的定价约 55%–80%（多家来源不一）。美元指数 12/15 亚洲时段到 105.93，自 10 月初涨 4.43%；美股下跌，中国 11 月零售销售同比仅 +0.5%（crypto.news 12/15）。3 个月美债 4.26%，持有现金的机会成本高。
+  [neutral/low] 事件：量子安全争论延续，无新的突发事件：这次下跌没有新的黑客、监管或量子破解事件。量子迁移方案（如冻结未迁移的早期币）仍在争论，Jack Mallers 12/14 公开反对冻结中本聪的币（The Block）；OCC 12/14 开放稳定币牌照申请窗口，属中性偏正面的监管进展。仍没有 secp256k1 被破解的证据。
+  [bullish/low] 情绪：极度恐惧持续一周：恐惧与贪婪指数 12/9–12/15 一直在 5–7，12/15 为 5（Extreme Fear）。Benjamin Cowen 提示美股下跌可能拖累 BTC 到年底。极端恐惧在历史上常出现在阶段底部附近，是反向偏多信号，但不能单独作为加仓理由。
 主要风险:
-  - 美联储持续加息、10 年期美债收益率突破 5%，可能引发风险资产进一步去杠杆；BTC 跌破长期持有者成本价（约 47,800）和前低（约 40,800）后，可能出现新一轮投降式抛售。
-  - 长期持有者向交易所转入创纪录数量的 BTC，表示潜在卖压还没有被消化完。
-  - 反向风险：估值（MVRV<1）和情绪（恐惧贪婪指数 5）已到历史极端，ETF 资金已转为净流入，反弹可能突然出现，减仓会踏空一部分涨幅。
+  - 跌破 12 月初低点约 4.08 万后，可能下探 3.9 万甚至更低，15% 仓位仍会承受亏损
+  - 美联储 1 月（1/27）再次加息、美元指数突破 106–107，风险资产继续承压
+  - 反向风险：杠杆已出清、估值极低，若宏观转向或 ETF 大幅流入，可能出现快速反弹，15% 仓位会踏空大部分涨幅
+  - 量子迁移争论升级（例如冻结早期币的提案获得推进）引发新一轮恐慌
 改变决定的条件:
-  - 收盘跌破 44,000，并且 ETF 重新连续 3 天以上净流出：降到 10%。
-  - 收盘重新站上 52,000，并且 ETF 周度净流入超过 5 亿美元：回到 25%。
-  - 收盘站上 58,000，或者美联储明确转向停止加息：考虑提高到 30%–35%。
-  - 出现任何 secp256k1 实际被破解的可信证据：清仓。
+  - 日线收盘重新站上 50,000 且 ETF 连续 3 个交易日净流入：加回 25%
+  - 日线收盘跌破 40,000 且 ETF 单周净流出超过 10 亿美元：降到 10%
+  - 美联储释放暂停加息信号、美元指数回落到 103 以下：重新评估，考虑加仓
+  - 出现 secp256k1 被实际破解或大额早期币被异常转移的证据：大幅减仓
 建议 7 天后重新评估
 本次由 Claude Code 定时任务决策（使用订阅额度，无 API 费用）
-护栏调整:
-  ! 变化 -5 个百分点小于 10，维持 25%
 参考来源:
-  - Decrypt: Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation
-  - CoinDesk: BTC drops to $48K ahead of U.S. inflation report https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report
-  - Bitcoin Magazine: Bitcoin Price Falls Below $48,000 https://bitcoinmagazine.com/news/bitcoin-price-falls-below-48000
-  - CoinGlass BTC https://www.coinglass.com/currencies/BTC
-  - KuCoin: Bitcoin ETFs Record $152M Net Inflows on Dec 9 https://www.kucoin.com/news/flash/bitcoin-etfs-record-152m-net-inflows-on-dec-9-fidelity-leads-with-198-85m
-  - The Block: Bitcoin developers detail post-quantum upgrade https://theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186
-  - CryptoSlate: Long-term holders accounted for nearly a third of Saturday's on-chain losses https://cryptoslate.com/long-term-bitcoin-holders-accounted-for-nearly-a-third-of-saturdays-on-chain-losses/
-  - Cryptonomist: Bitcoin futures open interest https://en.cryptonomist.ch/2026/12/04/bitcoin-futures-open-interest/
+  - crypto.news: Why is Bitcoin price down today? Three factors driving the sell-off https://crypto.news/why-bitcoin-price-down-today-below-45000/
+  - NewsBTC: Bitcoin Price Crashes Below $45,000, Wiping Out Most of December's Gains https://www.newsbtc.com/bitcoin-news/bitcoin-price-futures-selling-pressure/
+  - The Block: Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow https://theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042
+  - Motley Fool: Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails https://www.fool.com/coverage/stock-market-today/2026/12/14/crypto-market-today-dec-14-crypto-slides-as-risk-off-mood-prevails/
+  - Yahoo Finance: Why Is Bitcoin Below $45,000 Again? Start With the Liquidation Data https://finance.yahoo.com/markets/crypto/articles/why-bitcoin-below-45-000-051000893.html
+  - Babypips: Daily financial forex market recap 2026-12-10 https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-10
+  - 247wallst: Traders Now See the Fed Hiking Rates in December and Again in January https://247wallst.com/investing/2026/12/01/traders-now-see-the-fed-hiking-rates-in-december-and-again-in-january/

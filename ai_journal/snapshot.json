@@ -17,17 +17,17 @@
   "trend_rule_note": "200 日均线 ±3% 缓冲规则当前为 下跌模式",
   "perp_funding": {
     "source": "hyperliquid",
-    "avg_1d_annualized": 0.0695,
-    "avg_7d_annualized": 0.059,
-    "avg_30d_annualized": 0.0591,
+    "avg_1d_annualized": 0.0516,
+    "avg_7d_annualized": 0.0561,
+    "avg_30d_annualized": 0.0588,
     "note": "两家交易所的资金费率公式都含每 8 小时 0.01% 的利率基准（年化约 11%）；长期低于它说明多头不拥挤，明显高于它说明多头拥挤"
   },
   "perp_open_interest": {
     "source": "hyperliquid",
-    "open_interest_btc": 45578.04,
-    "open_interest_usd": 2018696816,
-    "mark_price": 44291.0,
-    "volume_24h_usd": 3609727335
+    "open_interest_btc": 47538.63,
+    "open_interest_usd": 2163768388,
+    "mark_price": 45516.0,
+    "volume_24h_usd": 4658450487
   },
   "us_3m_tbill": 0.0426,
   "structured_data": {
@@ -36,43 +36,43 @@
       "daily_total_musd": [
         {
           "date": "2026-11-30",
-          "total_musd": -354.6
+          "total_musd": 0.0
         },
         {
           "date": "2026-12-01",
-          "total_musd": -227.6
+          "total_musd": -247.9
         },
         {
           "date": "2026-12-02",
-          "total_musd": 151.9
+          "total_musd": 156.0
         },
         {
           "date": "2026-12-03",
-          "total_musd": -199.7
+          "total_musd": -205.1
         },
         {
           "date": "2026-12-07",
-          "total_musd": 592.4
+          "total_musd": 608.4
         },
         {
           "date": "2026-12-08",
-          "total_musd": 129.2
+          "total_musd": 132.7
         },
         {
           "date": "2026-12-09",
-          "total_musd": 77.1
+          "total_musd": 79.1
         },
         {
           "date": "2026-12-10",
-          "total_musd": -44.3
+          "total_musd": -45.5
         },
         {
           "date": "2026-12-11",
-          "total_musd": 4.4
+          "total_musd": 4.5
         }
       ],
-      "sum_last_5_days_musd": 758.8,
-      "sum_last_10_days_musd": 128.8
+      "sum_last_5_days_musd": 779.2,
+      "sum_last_10_days_musd": 482.2
     },
     "onchain": {
       "source": "coinmetrics community",
@@ -86,7 +86,7 @@
     "stablecoins": {
       "source": "defillama",
       "total_usd_bn": 280.8,
-      "change_30d_pct": -1.9
+      "change_30d_pct": -1.92
     },
     "fear_greed": [
       {

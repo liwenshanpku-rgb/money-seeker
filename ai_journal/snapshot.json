@@ -1,108 +1,93 @@
 {
-  "as_of_close_utc": "2026-12-17",
-  "btc_close_usd": 44843.37,
+  "as_of_close_utc": "2026-12-18",
+  "btc_close_usd": 45741.63,
   "returns": {
-    "7d": -0.0443,
-    "30d": -0.3095,
-    "90d": -0.4456,
-    "365d": -0.48
+    "7d": -0.026,
+    "30d": -0.2747,
+    "90d": -0.437,
+    "365d": -0.4651
   },
-  "sma50": 61545.58,
-  "sma200": 69182.96,
-  "pct_vs_sma200": -0.3518,
-  "realized_vol_30d_annualized": 0.8459,
-  "drawdown_from_all_time_high": -0.6403,
+  "sma50": 60900.57,
+  "sma200": 69054.62,
+  "pct_vs_sma200": -0.3376,
+  "realized_vol_30d_annualized": 0.8508,
+  "drawdown_from_all_time_high": -0.6331,
   "all_time_high_in_data": 124658.54,
   "trend_rule_mode": "DOWN",
   "trend_rule_note": "200 日均线 ±3% 缓冲规则当前为 下跌模式",
   "perp_funding": {
     "source": "hyperliquid",
-    "avg_1d_annualized": 0.0964,
-    "avg_7d_annualized": 0.0617,
+    "avg_1d_annualized": 0.0921,
+    "avg_7d_annualized": 0.0669,
     "avg_30d_annualized": 0.0574,
     "note": "两家交易所的资金费率公式都含每 8 小时 0.01% 的利率基准（年化约 11%）；长期低于它说明多头不拥挤，明显高于它说明多头拥挤"
   },
   "perp_open_interest": {
     "source": "hyperliquid",
-    "open_interest_btc": 47838.26,
-    "open_interest_usd": 2140331601,
-    "mark_price": 44741.0,
-    "volume_24h_usd": 3597590616
+    "open_interest_btc": 47137.73,
+    "open_interest_usd": 2216416038,
+    "mark_price": 47020.0,
+    "volume_24h_usd": 3538267018
   },
-  "us_3m_tbill": 0.0428,
   "structured_data": {
     "etf_flows": {
       "source": "bitbo.io",
       "daily_total_musd": [
         {
-          "date": "2026-12-03",
-          "total_musd": -174.3
-        },
-        {
           "date": "2026-12-04",
-          "total_musd": -974.2
+          "total_musd": -0.0
         },
         {
           "date": "2026-12-07",
-          "total_musd": 598.9
+          "total_musd": 627.9
         },
         {
           "date": "2026-12-08",
-          "total_musd": 130.6
+          "total_musd": 136.9
         },
         {
           "date": "2026-12-09",
-          "total_musd": 77.9
+          "total_musd": 81.7
         },
         {
           "date": "2026-12-10",
-          "total_musd": -44.8
+          "total_musd": -46.9
         },
         {
           "date": "2026-12-11",
-          "total_musd": -371.4
+          "total_musd": -389.3
         },
         {
           "date": "2026-12-14",
-          "total_musd": -24.0
+          "total_musd": -25.1
         },
         {
           "date": "2026-12-15",
-          "total_musd": -248.9
+          "total_musd": -260.9
         },
         {
           "date": "2026-12-16",
           "total_musd": 1.0
         }
       ],
-      "sum_last_5_days_musd": -688.1,
-      "sum_last_10_days_musd": -1029.2
+      "sum_last_5_days_musd": -721.2,
+      "sum_last_10_days_musd": 125.3
     },
     "onchain": {
       "source": "coinmetrics community",
-      "as_of": "2026-12-17",
-      "mvrv": 0.901,
-      "mvrv_30d_ago": 1.212,
-      "active_addresses_7d_avg": 675252,
-      "active_addresses_30d_avg": 701419,
+      "as_of": "2026-12-18",
+      "mvrv": 0.919,
+      "mvrv_30d_ago": 1.176,
+      "active_addresses_7d_avg": 669805,
+      "active_addresses_30d_avg": 700879,
       "note": "MVRV = 市值 / 已实现市值；历史上 >3 偏热，<1 是深度低估"
     },
     "stablecoins": {
       "source": "defillama",
-      "total_usd_bn": 280.0,
-      "change_30d_pct": -1.9
+      "total_usd_bn": 278.7,
+      "change_30d_pct": -1.99
     },
     "fear_greed": [
-      {
-        "date": "2026-12-11",
-        "value": 5,
-        "label": "Extreme Fear"
-      },
-      {
-        "date": "2026-12-12",
-        "value": 7,
-        "label": "Extreme Fear"
-      },
       {
         "date": "2026-12-13",
         "value": 7,
@@ -126,6 +111,16 @@
       {
         "date": "2026-12-17",
         "value": 8,
+        "label": "Extreme Fear"
+      },
+      {
+        "date": "2026-12-18",
+        "value": 10,
+        "label": "Extreme Fear"
+      },
+      {
+        "date": "2026-12-19",
+        "value": 12,
         "label": "Extreme Fear"
       }
     ]

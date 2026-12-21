@@ -24,10 +24,10 @@
   },
   "perp_open_interest": {
     "source": "hyperliquid",
-    "open_interest_btc": 45026.75,
-    "open_interest_usd": 2065422246,
-    "mark_price": 45871.0,
-    "volume_24h_usd": 2595518354
+    "open_interest_btc": 45035.3,
+    "open_interest_usd": 2065589274,
+    "mark_price": 45866.0,
+    "volume_24h_usd": 2597999680
   },
   "structured_data": {
     "etf_flows": {
@@ -43,7 +43,7 @@
         },
         {
           "date": "2026-12-08",
-          "total_musd": 133.7
+          "total_musd": 133.8
         },
         {
           "date": "2026-12-09",
@@ -55,7 +55,7 @@
         },
         {
           "date": "2026-12-11",
-          "total_musd": -380.2
+          "total_musd": -380.3
         },
         {
           "date": "2026-12-14",
@@ -74,7 +74,7 @@
           "total_musd": -186.4
         }
       ],
-      "sum_last_5_days_musd": -1022.4,
+      "sum_last_5_days_musd": -1022.5,
       "sum_last_10_days_musd": -860.0
     },
     "onchain": {

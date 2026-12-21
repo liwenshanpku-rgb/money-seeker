@@ -1,18 +1,18 @@
-日期: 2026-12-13   BTC: 47,601   趋势规则: DOWN
-模型建议仓位: 15%（采样 [15]）   置信度: medium
+日期: 2026-12-20   BTC: 46,443   趋势规则: DOWN
+模型建议仓位: 15%（采样 [15]）   置信度: low
 执行仓位: 15%（上次 15%）
-判断: 维持 15%。本周 BTC 在 4.6–5.0 万之间震荡，12/13 收盘 47,601，上周设的三个调仓条件都没有触发。ETF 资金转为小幅净流入，情绪也到了极端，这两点偏多；但美联储加息并暗示 2027 年继续加，趋势仍远在 200 日均线下方，这两点偏空。多空相互抵消，按规则维持上次仓位。
+判断: 维持 15%。本周 BTC 在 4.25–4.8 万之间震荡，12/20 收盘 46,443，7 日 -2.4%。上周设的三个调仓条件都没有触发：没有收盘站上 5.2 万或 6 万，也没有跌破 4 万。ETF 重新转为连续净流出，美联储偏鹰、美元走强，这些偏空；估值低于持币成本、情绪极度恐惧，这些偏多。多空相互抵消，维持上次仓位。
 主要依据:
-  [bearish/high] 趋势仍处下跌模式，低位震荡：12/13 收盘 47,601，7 日 +2.5%，30 日 -30%，比 200 日均线（69,762）低 32%，50 日均线 64,418。周中曾反弹到约 50,431，但没能站稳 5 万；12/5 低点约 40,800。30 日年化波动率 86%。
-  [bullish/medium] ETF 结束连续 6 周流出：截至 12/11 的一周净流入约 5.71 亿美元（SoSoValue），是 10/23 以来首个净流入周，其中 FBTC +6.06 亿、IBIT +0.42 亿。12/7 +6.37 亿、12/8 +1.39 亿（bitbo），但周四、周五合计流出约 2.38 亿，资金在周内转弱。12 月至今累计仍净流出约 8 亿；此前 6 周累计流出约 78 亿。
-  [neutral/low] 杠杆继续出清：Hyperliquid 资金费率 1 日年化 2.7%，7 日年化 6.1%，低于约 11% 的基准，多头不拥挤。持仓量从上周的 50,400 BTC 降到 42,461 BTC（约 20 亿美元）；24h 成交额从 38.7 亿降到 19.9 亿，交投降温。没有查到 12/12 的全市场爆仓或期权偏度数据。
-  [bullish/low] 链上估值处于低位，但本周 MVRV 数据缺失：Coin Metrics 12/13 的 MVRV 没有返回数值；上周 12/5 为 0.827，按价格变动推算仍在 1 以下。7 日活跃地址 65.9 万，低于 30 日均值 69.1 万，恐慌换手已经退潮。稳定币总量 2,811 亿，30 天 -1.8%，比上周的 -4% 缓和。没有找到 12 月的 Glassnode 长期持有者数据。
-  [bearish/high] 美联储加息，并暗示 2027 年继续加：12/9 FOMC 以 12:0 加息 25 基点到 4.00%–4.25%，是 2026 年第二次加息；点阵图中位数显示 2027 年底为 4.6%，即还有两次加息（CNBC 等）。11 月 CPI 同比 3.7%（据 12/10 波段记录）。3 个月美债收益率 4.25%，持有现金的回报不低。
-  [neutral/medium] 量子安全：行业开始应对，叙事降温：12/3 比特币开发者承诺优先推进后量子签名，计划在 2027 年 1 月前提出草案（Forklog）。12/7 BlackRock、Coinbase、Blockstream 等组成的 Bitcoin Security Consortium 表示会资助并测试抗量子升级。本周没有新的负面披露，但升级需要数年，这个结构性担忧会长期存在。
-  [bullish/medium] 情绪持续极度恐惧：恐惧贪婪指数 12/11–12/14 在 5–7，已经连续两周低于 10，是有记录以来最长的极端恐惧区间之一。分析普遍认为价格在所有主要日均线下方，需要收盘站上约 48,300 才能打破下跌结构。
+  [bearish/high] 趋势仍处下跌模式，底部区间震荡：12/20 收盘 46,443，比 200 日均线（68,868）低 33%，50 日均线降到 59,672。12/16 盘中最低约 42,450，周高约 48,000，仍高于 12/5 的低点 40,800。30 日年化波动率 85%。
+  [bearish/medium] ETF 重新转为连续净流出：bitbo：12/10 起连续 6 个交易日净流出，12/11 -3.80 亿、12/15 -2.55 亿、12/16 -1.76 亿、12/17 -1.86 亿，近 5 日合计 -10.2 亿美元。Farside 口径 12/16 -2.82 亿，FBTC 与 IBIT 占约 92%（financefeeds）。上上周 5.71 亿的净流入基本被抵消。
+  [neutral/medium] 杠杆偏低，圣诞期权到期：Hyperliquid 资金费率 7 日年化 7.4%，低于约 11% 的基准；持仓量 45,027 BTC（约 20.7 亿美元），比上周的 42,461 略有回升。12/25 约有 120–126 亿美元的 BTC 期权到期（Bitcoin.com、Archyde），到期前后波动可能放大。
+  [bullish/medium] MVRV 仍低于 1：Coin Metrics 12/19 的 MVRV 为 0.946（30 天前 1.159，12/5 为 0.827），市值仍低于全网持币成本，历史上属于熊市底部区域，但可能在 1 以下停留数月。7 日活跃地址 67.0 万，略低于 30 日均值 69.7 万。稳定币总量 2,791 亿，30 天 -0.9%，基本持平。
+  [bearish/medium] 宏观：美联储偏鹰，美元连续走强：截至 12/11，标普 500 单周跌约 3.2%，美元连续 7 周上涨；美联储 12/9 加息到 4.00%–4.25%，并暗示 2027 年还要加。12/15 标普再跌 1.46% 到 6,899，原因是对继续加息和 AI 融资的担忧（LPL、Yahoo）。2 年期与 10 年期美债利差收窄到约 18 个基点。没有查到 12/18 当周完整的宏观数据。
+  [neutral/low] 量子升级进度与监管动态：CryptoQuant 认为抗量子升级可能需要整个 2027 年甚至更久，已有 83 家加密公司加入后量子安全合作（The Block，12/10）；BIP-360/361 草案计划在 2027 年 1 月底前完成。CFTC 主席表示还会出台更多加密规则。本周没有新的重大负面事件。
+  [bullish/low] 情绪极度恐惧，但在缓慢回升：恐惧贪婪指数从 12/11 的 5 回升到 12/21 的 14，仍属于极度恐惧，已经持续三周。
 主要风险:
-  - 下行：2027 年继续加息加上高通胀，风险资产估值承压；如果跌破 40,800 低点，可能下探 35,000–38,000。
-  - 上行（踏空）：情绪极端且 ETF 开始回流，一旦站上 5.2 万，可能出现快速的空头回补，15% 的仓位会跟不上。
+  - 下行：ETF 持续流出叠加圣诞前后流动性变差，跌破 4.08 万后可能下探 3.5–3.8 万。
+  - 上行（踏空）：MVRV<1、情绪极端、杠杆低，出现空头回补时 15% 的仓位跟不上。
 改变决定的条件:
   - 收盘站上 52,000，且 ETF 连续 3 天净流入：回到 25%–30%。
   - 收盘站上 60,000：回到 40% 左右。
@@ -23,11 +23,11 @@
 护栏调整:
   ! 变化 +0 个百分点小于 10，维持 15%
 参考来源:
-  - Crypto week in review, 7 Dec to 13 Dec 2026 (The Daily Coins) https://thedailycoins.io/2026/12/crypto-week-in-review-2026-12-13/
-  - Bitcoin Price Shows Early Momentum Recovery (Cryptonomist) https://en.cryptonomist.ch/2026/12/13/bitcoin-price-s-million-etf-inflows-end-december-13-2026/
-  - Fed interest rate decision December 2026: Live updates (CNBC) https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html
-  - FOMC December 2026: Fed Hikes Rates, 2 More in 2027 https://journalarta.com/en/2026/12/10/fomc-december-2026-fed-rate-hike-dot-plot/
-  - U.S. Spot Bitcoin ETFs Draw $571.3 Million in Weekly Net Inflows (Wisevoter) https://wisevoter.com/world/us/2026/12/12/us-spot-bitcoin-etfs-weekly-inflows-december-2026
-  - U.S. Spot Bitcoin ETFs Snap Six-Week Outflow Streak (CoinIdol) https://coinidol.com/six-week-outflow-streak/
-  - BlackRock, Strategy and Coinbase to fund Bitcoin post-quantum upgrades (Forklog) https://forklog.com/en/blackrock-strategy-and-coinbase-to-fund-bitcoin-post-quantum-upgrades/
-  - Bitcoin developers to draft post-quantum security proposals by January 2027 (Forklog) https://forklog.com/en/bitcoin-developers-to-draft-post-quantum-security-proposals-by-january-2027/
+  - Bitcoin Price $46,600: Needs $47,601 for a Green Week (FinanceFeeds) https://financefeeds.com/bitcoin-price-46600-sunday-needs-47601-for-green-week-etf-outflows-end-bull-51000-bear-42500/
+  - Bitcoin Fell to $46,397 as Traders Priced in More Fed Rate Increases (Archyde) https://www.archyde.com/bitcoin-fell-46-397-traders-priced-federal-reserve-rate/
+  - Bitcoin Derivatives Traders Face a $12 Billion Christmas Reckoning (Bitcoin.com) https://news.bitcoin.com/market-updates/bitcoin-derivatives-traders-face-a-12-billion-christmas-reckoning
+  - Crypto ETFs Record $291 Million in Outflows as Bitcoin Funds Lose Over $1 Billion in Five Sessions (FinanceFeeds) https://financefeeds.com/crypto-etfs-record-291-million-in-outflows-as-bitcoin-funds-lose-over-1-billion-in-five-sessions/
+  - Bitcoin ETFs bleed $1.15 billion in six days (CryptoSlate) https://cryptoslate.com/bitcoin-etfs-bleed-1-15-billion-in-six-days-as-ethereum-attracts-fresh-capital/
+  - Weekly Market Performance — December 11, 2026 (LPL) https://www.lpl.com/research/blog/weekly-market-performance-december-11-2026.html
+  - Stocks settle sharply lower on tech (Yahoo Finance) https://finance.yahoo.com/news/stocks-settle-sharply-lower-tech-213806648.html
+  - CryptoQuant: quantum upgrade 2027 or longer; 83 crypto firms on post-quantum security (The Block) https://theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114

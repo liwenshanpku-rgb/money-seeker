@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T08:59:02+00:00",
-  "as_of_close_utc": "2026-12-20",
-  "price": 46404.9,
+  "generated_at": "2026-12-22T07:04:47+00:00",
+  "as_of_close_utc": "2026-12-21",
+  "price": 44995.7,
   "price_source": "kraken XBTUSD 1d",
   "plan_b": {
     "mode": "DOWN",
     "mode_since": "2026-11-13",
     "switched_today": false,
     "target_pct": 50.0,
-    "sma": 68810.34,
-    "upper": 70874.65,
-    "lower": 66746.03,
-    "distance_to_switch": 0.52731,
+    "sma": 68716.25,
+    "upper": 70777.73,
+    "lower": 66654.76,
+    "distance_to_switch": 0.572989,
     "params": {
       "core": 0.5,
       "sma_days": 200,
@@ -29,7 +29,7 @@
     "decided_at": "2026-12-21T01:15:32+00:00",
     "confidence": "low",
     "stance": "维持 15%。本周 BTC 在 4.25–4.8 万之间震荡，12/20 收盘 46,443，7 日 -2.4%。上周设的三个调仓条件都没有触发：没有收盘站上 5.2 万或 6 万，也没有跌破 4 万。ETF 重新转为连续净流出，美联储偏鹰、美元走强，这些偏空；估值低于持币成本、情绪极度恐惧，这些偏多。多空相互抵消，维持上次仓位。",
-    "age_days": 1,
+    "age_days": 2,
     "stale": false
   }
 }

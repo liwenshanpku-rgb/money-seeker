@@ -17,17 +17,17 @@
   "trend_rule_note": "200 日均线 ±3% 缓冲规则当前为 下跌模式",
   "perp_funding": {
     "source": "hyperliquid",
-    "avg_1d_annualized": 0.0823,
-    "avg_7d_annualized": 0.0752,
-    "avg_30d_annualized": 0.0648,
+    "avg_1d_annualized": 0.0864,
+    "avg_7d_annualized": 0.0814,
+    "avg_30d_annualized": 0.0649,
     "note": "两家交易所的资金费率公式都含每 8 小时 0.01% 的利率基准（年化约 11%）；长期低于它说明多头不拥挤，明显高于它说明多头拥挤"
   },
   "perp_open_interest": {
     "source": "hyperliquid",
-    "open_interest_btc": 46565.35,
-    "open_interest_usd": 2228291680,
-    "mark_price": 47853.0,
-    "volume_24h_usd": 4389306707
+    "open_interest_btc": 46751.69,
+    "open_interest_usd": 2201116408,
+    "mark_price": 47081.0,
+    "volume_24h_usd": 4288661048
   },
   "us_3m_tbill": 0.0434,
   "structured_data": {
@@ -40,53 +40,53 @@
         },
         {
           "date": "2026-12-09",
-          "total_musd": 83.5
+          "total_musd": 82.1
         },
         {
           "date": "2026-12-10",
-          "total_musd": -51.1
+          "total_musd": -50.3
         },
         {
           "date": "2026-12-11",
-          "total_musd": -398.1
+          "total_musd": -391.4
         },
         {
           "date": "2026-12-14",
-          "total_musd": -21.3
+          "total_musd": -21.0
         },
         {
           "date": "2026-12-15",
-          "total_musd": -266.7
+          "total_musd": -262.3
         },
         {
           "date": "2026-12-16",
-          "total_musd": -184.7
+          "total_musd": -181.6
         },
         {
           "date": "2026-12-17",
-          "total_musd": -195.1
+          "total_musd": -191.9
         },
         {
           "date": "2026-12-18",
           "total_musd": 5.5
         }
       ],
-      "sum_last_5_days_musd": -662.3,
-      "sum_last_10_days_musd": -1028.0
+      "sum_last_5_days_musd": -651.3,
+      "sum_last_10_days_musd": -1010.9
     },
     "onchain": {
       "source": "coinmetrics community",
-      "as_of": "2026-12-21",
-      "mvrv": 0.905,
-      "mvrv_30d_ago": 1.13,
-      "active_addresses_7d_avg": 649431,
-      "active_addresses_30d_avg": 686676,
+      "as_of": "2026-12-22",
+      "mvrv": 0.969,
+      "mvrv_30d_ago": 1.148,
+      "active_addresses_7d_avg": 642055,
+      "active_addresses_30d_avg": 689081,
       "note": "MVRV = 市值 / 已实现市值；历史上 >3 偏热，<1 是深度低估"
     },
     "stablecoins": {
       "source": "defillama",
-      "total_usd_bn": 278.9,
-      "change_30d_pct": -0.97
+      "total_usd_bn": 278.5,
+      "change_30d_pct": -1.19
     },
     "fear_greed": [
       {

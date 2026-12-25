@@ -1,36 +1,36 @@
-【AI 波段】触发：24 小时 +6.2%，盘中价 47,796
-日期: 2026-12-22   BTC: 48,034   趋势规则: DOWN
+【AI 波段】触发：72 小时 +11.0%，盘中价 49,754
+日期: 2026-12-24   BTC: 49,213   趋势规则: DOWN
 模型建议仓位: 15%（采样 [15]）   置信度: low
 执行仓位: 15%（上次 15%）
-判断: 维持 15%。这次 24 小时 +6.2%（12/22 收盘 48,034，盘中最高约 48,400–49,000）主要由叙事驱动：Anthropic 发布研究，认为量子计算短期内不会威胁比特币加密，缓解了 12 月初压垮币价的“AI/量子破解”担忧，再叠加节前流动性稀薄时的空头回补。但同一天 ETF 仍净流出约 2.17 亿美元，10 日累计净流出约 10.3 亿，价格仍比 200 日均线低 30%，上次设的加仓条件（收盘站上 5 万且 ETF 连续 3 天净流入）未满足，所以不追涨。
+判断: 维持 15%。72 小时 +11%（12/24 收盘 49,213，盘中约 49,750）是 12/22 量子担忧缓解行情的延续：12/23 先回落到 4.7 万下方，12/24 平安夜在油价回落、科技股反弹和约 2–2.5 亿美元空头爆仓推动下重回 4.9 万。但这仍是节日薄流动性里的空头回补，ETF 只在 12/23 小幅净流入 1,980 万美元（本周前三天合计约 -2.74 亿），价格仍比 200 日均线低 28%，上次设的加仓条件（收盘站上 5.2 万且 ETF 连续 3 天净流入）未满足，所以继续不追涨。
 主要依据:
-  [bearish/high] 价格趋势仍在 200 日均线下方的下跌模式：快照：12/22 收盘 48,033.77，SMA200 68,708（-30.1%），SMA50 58,430；7 日 +8.4%，30 日 -21.6%，距历史高点 -61.5%；趋势规则=下跌模式。
-  [bearish/high] 现货 ETF 在反弹当天仍净流出：Farside（经 KuCoin/Bitcoin.com 报道）：12/22 净流出约 2.17 亿美元，IBIT -1.02 亿、FBTC -1.01 亿，12 月累计流出约 19.3 亿；快照近 5 日 -6.62 亿、近 10 日 -10.28 亿美元。
-  [neutral/medium] 上涨部分来自空头回补，杠杆不拥挤：Hyperliquid 资金费率 1 日年化 8.2%，低于约 11% 的基准；持仓 46,565 BTC 基本持平，24h 成交 43.9 亿美元（前日 30.3 亿）。CoinGlass 12/22 期货 OI 约 356 亿美元；TokenPost：12/22 15:31 ET 一小时空头爆仓 2,078 万美元。
-  [bullish/medium] 估值低于持币成本：Coin Metrics：MVRV 0.905（30 天前 1.13），历史上 <1 属深度低估；活跃地址 7 日均 64.9 万低于 30 日均 68.7 万；稳定币总量 2,789 亿美元，30 日 -0.97%，没有新增资金流入迹象。
-  [bearish/medium] 美联储偏鹰、美元和长端收益率偏高：12/9 加息 25 基点至 4.00%–4.25% 并暗示 2027 年继续加息；12/14 美元指数约 105.9；12/18 当周 10 年期美债收益率约 4.98%（单一来源）；3 个月美债 4.34%。未找到 12/22 当天的宏观收盘数据。
-  [bullish/medium] 量子安全担忧缓解（本次催化剂）：CNBC 12/22：Anthropic 在 GitHub 发布研究，结论是量子计算暂不构成对比特币网络加密的直接威胁，BTC 涨约 8% 至 48,411（Coin Metrics）；12 月初的下跌部分源于情报机构关于 AI 威胁加密的警告。12/7–12/19 开发者发布了 4 个抗量子签名方案，Bitcoin Core 开发者预计 1 月提交量子时代路线图。
-  [bullish/low] 情绪仍处极度恐惧：恐惧贪婪指数 12/22 为 12、12/23 为 10，连续一周多低于 15；反弹没有扭转情绪，逆向角度偏多。
+  [bearish/high] 反弹仍在 200 日均线下方的下跌模式内：快照：12/24 收盘 49,212.94，SMA200 68,569（-28.2%），SMA50 57,197；7 日 +9.7%，30 日 -17.8%，距历史高点 -60.5%；趋势规则=下跌模式。低点从 12/16 的 42,450 抬高到 12/23 约 46,800，短期结构转好但尚未突破 5 万。
+  [bearish/medium] ETF 流出放缓，但只有一天小幅净流入：Farside（经 KuCoin/Blockonomi/Coin-Turk）：12/23 净流入 1,980 万美元（IBIT +5,870 万、GBTC -3,920 万），结束连续两天净流出；本周前三个交易日合计约 -2.74 亿，12/11–12/23 累计约 -13.8 亿。快照（bitbo）近 10 日 -14.4 亿美元。
+  [neutral/medium] 空头集中爆仓推动上涨，资金费率回到基准：Tilt：12/24 一小时内空头爆仓 7,100 万美元，24 小时全网爆仓超 2.5 亿；Blockonomi（CoinAlko）：16:40 UTC 时三大所爆仓 1.99 亿，其中空头 1.64 亿（83%）。Hyperliquid 资金费率 1 日年化 10.8%（7 日 8.9%），接近约 11% 的基准；持仓从 46,565 升到 48,114 BTC。12/25 有约 100–120 亿美元期权到期（仅见标题，未核实细节）。
+  [bullish/medium] 估值回到持币成本附近：Coin Metrics 12/24：MVRV 0.995（30 天前 1.126），仍在 1 附近的历史低估区；但活跃地址 7 日均 61.3 万低于 30 日均 68.5 万，稳定币总量 2,788 亿美元、30 日 -1.0%，没有新增资金进场的迹象。
+  [bearish/medium] 通胀黏性高、美联储偏鹰、长端收益率约 5%：Blockonomi：BEA 公布 11 月 PCE 同比 3.8%、核心 3.4%；12/21 美元指数 106.21、10 年期美债约 5.02%、2s10s 利差收窄到 18 基点（Babypips/FXStreet）；美联储 12/9 加息至 4.00%–4.25%。Tilt：平安夜油价回落、科技股反弹带来短暂风险偏好。
+  [bullish/medium] 量子担忧缓解的叙事仍在发酵，但出现质疑：CNBC/Tilt：Anthropic 12/22 发布的密码学笔记缓解了量子破解担忧；同时有科学家和研究者质疑该研究，Coin Insider 指出没有确凿证据证明研究直接引发涨势；分析称拟议的 SHRINCS 抗量子签名每笔交易成本约 1.40 美元。Bitcoin Core 开发者预计 1 月提交量子时代路线图。
+  [bullish/low] 情绪从极度恐惧小幅回升：恐惧贪婪指数 12/23 为 10，12/24 为 13，12/25 为 15，仍属极度恐惧；逆向角度偏多，但回升幅度很小。
 主要风险:
-  - 节前流动性稀薄放大了涨幅，12/17 的 +6.6% 反弹此前就在几天内回吐；如果 ETF 继续流出，可能再跌回 4.5 万下方。
-  - 量子叙事只是消除一个利空，不能抵消美联储加息、美元走强和 ETF 持续流出。
-  - 踏空风险：如果 1 月的抗量子路线图提案落地并带动 ETF 回流，15% 仓位会明显跑输。
-  - 催化剂的报道主要来自单一媒体，涨幅数字（6%–8%）在各来源间不一致。
+  - 节日期间成交稀薄，涨势主要靠空头爆仓；12/9 和 12/17 的两次反弹都在几天内大部分回吐，节后流动性恢复时可能再跌回 4.5 万附近。
+  - 12/25 前后的大额期权到期结束后，对冲盘撤出可能放大波动。
+  - 美国通胀黏性（PCE 3.8%）和 10 年期收益率约 5% 可能让美联储 1 月继续偏鹰。
+  - 踏空风险：若站稳 5 万并带动 ETF 连续回流，15% 仓位会明显跑输。
 改变决定的条件:
   - 收盘站上 5.2 万且 ETF 连续 3 个交易日净流入：加到 30%。
   - Bitcoin Core 抗量子路线图正式提交，且 ETF 周度转为净流入：上调到 25%–30%。
-  - 收盘跌破 4.2 万（12/16 低点附近）且 ETF 继续大额流出：降到 5%–10%。
-  - 美联储释放进一步加息信号或美元指数突破 107：考虑降到 10%。
+  - 收盘跌破 4.4 万且 ETF 重新大额流出：降到 5%–10%。
+  - 美元指数突破 107 或美联储释放进一步加息信号：考虑降到 10%。
 建议 7 天后重新评估
 本次由 Claude Code 定时任务决策（使用订阅额度，无 API 费用）
 护栏调整:
   ! 变化 +0 个百分点小于 10，维持 15%
 参考来源:
+  - Bitcoin Reclaims $49,000 on Christmas Eve as Oil Drops and Quantum Fears Ease https://tilt.now/news/story/2026-12-24-bitcoin-reclaims-49-000-on-christmas-eve-as-oil-drops-and-1g9sup858dwpugnmxcm3psi6h
+  - Bitcoin Rises Above $49K as ETH Nears $1,600, Shorts Lose $100M https://blockonomi.com/bitcoin-rises-above-49k-as-eth-nears-1600-shorts-lose-100m/
+  - Bitcoin Tops $49,000 Then Erases Half Its Intraday Rally https://www.coininsider.org/news/bitcoin-price-rally-49000-pullback/
+  - US Bitcoin Spot ETFs See $19.8M Net Inflow, Ethereum ETFs Record $13.7M Net Outflow on Dec 23 https://www.kucoin.com/news/flash/us-bitcoin-spot-etfs-see-19-8m-net-inflow-ethereum-etfs-record-13-7m-net-outflow-on-dec-23
+  - US spot Bitcoin ETFs post $19.8 million inflow after $77 million outflow https://en.coin-turk.com/us-spot-bitcoin-etfs-post-19-8-million-inflow-after-77-million-outflow/
   - Bitcoin rallies after Anthropic research appears to temper quantum jitters https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html
-  - US Bitcoin ETFs See $216.6M Net Outflow, Ethereum ETFs Record $26.6M Net Inflow on Dec 22 https://www.kucoin.com/news/flash/us-bitcoin-etfs-see-216-6m-net-outflow-ethereum-etfs-record-26-6m-net-inflow-on-dec-22
-  - Bitcoin ETFs Lose $217M as December Outflows Approach $2B https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-lose-217m-as-december-outflows-approach-2b/
-  - Bitcoin Struggles to Hold $45,000: Three Critical Market Developments https://www.kriptofoni.com/en/bitcoin-btc-price-analysis-december-22-2026/
-  - Bitcoin Short Positions See $20.78 Million in One-Hour Liquidations https://www.tokenpost.com/news/investing/80738
-  - Bitcoin (BTC) Open Interest Chart & Data https://www.coinglass.com/open-interest/BTC
-  - Financial & Forex Market Recap: Dec. 22, 2026 https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22
-  - Nasdaq jumps 5.5% in weekly rebound as chip rally overpowers yield spike to 4.98% https://hdfcsky.com/news/nasdaq-jumps-5-5percent-in-weekly-rebound-as-chip-rally-overpowers-yield-spike-to-4-98percent
+  - On the Chain: Bitcoin surges past US$49,000 as traders brace for US$10 billion Christmas expiry https://www.proactiveinvestors.com/companies/news/1104010/on-the-chain-bitcoin-surges-past-us-49-000-as-traders-brace-for-us-10-billion-christmas-expiry-1104010.html
+  - Financial & Forex Market Recap: Dec. 21, 2026 https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21

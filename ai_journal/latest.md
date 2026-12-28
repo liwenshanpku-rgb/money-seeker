@@ -1,33 +1,32 @@
-日期: 2026-12-20   BTC: 46,443   趋势规则: DOWN
+日期: 2026-12-27   BTC: 49,282   趋势规则: DOWN
 模型建议仓位: 15%（采样 [15]）   置信度: low
 执行仓位: 15%（上次 15%）
-判断: 维持 15%。本周 BTC 在 4.25–4.8 万之间震荡，12/20 收盘 46,443，7 日 -2.4%。上周设的三个调仓条件都没有触发：没有收盘站上 5.2 万或 6 万，也没有跌破 4 万。ETF 重新转为连续净流出，美联储偏鹰、美元走强，这些偏空；估值低于持币成本、情绪极度恐惧，这些偏多。多空相互抵消，维持上次仓位。
+判断: 维持 15%。BTC 在圣诞期间反弹，12/25 一度站上 5 万（最高约 50,681），之后回落，12/27 收盘 49,282，7 日 +6.1%。上周设的条件都没有触发：没有收盘站上 5.2 万，ETF 也没有连续 3 天净流入。反弹发生在节假日流动性很薄的时候，持续性存疑；美联储仍偏鹰，趋势依然很弱。继续等待更明确的信号。
 主要依据:
-  [bearish/high] 趋势仍处下跌模式，底部区间震荡：12/20 收盘 46,443，比 200 日均线（68,868）低 33%，50 日均线降到 59,672。12/16 盘中最低约 42,450，周高约 48,000，仍高于 12/5 的低点 40,800。30 日年化波动率 85%。
-  [bearish/medium] ETF 重新转为连续净流出：bitbo：12/10 起连续 6 个交易日净流出，12/11 -3.80 亿、12/15 -2.55 亿、12/16 -1.76 亿、12/17 -1.86 亿，近 5 日合计 -10.2 亿美元。Farside 口径 12/16 -2.82 亿，FBTC 与 IBIT 占约 92%（financefeeds）。上上周 5.71 亿的净流入基本被抵消。
-  [neutral/medium] 杠杆偏低，圣诞期权到期：Hyperliquid 资金费率 7 日年化 7.4%，低于约 11% 的基准；持仓量 45,027 BTC（约 20.7 亿美元），比上周的 42,461 略有回升。12/25 约有 120–126 亿美元的 BTC 期权到期（Bitcoin.com、Archyde），到期前后波动可能放大。
-  [bullish/medium] MVRV 仍低于 1：Coin Metrics 12/19 的 MVRV 为 0.946（30 天前 1.159，12/5 为 0.827），市值仍低于全网持币成本，历史上属于熊市底部区域，但可能在 1 以下停留数月。7 日活跃地址 67.0 万，略低于 30 日均值 69.7 万。稳定币总量 2,791 亿，30 天 -0.9%，基本持平。
-  [bearish/medium] 宏观：美联储偏鹰，美元连续走强：截至 12/11，标普 500 单周跌约 3.2%，美元连续 7 周上涨；美联储 12/9 加息到 4.00%–4.25%，并暗示 2027 年还要加。12/15 标普再跌 1.46% 到 6,899，原因是对继续加息和 AI 融资的担忧（LPL、Yahoo）。2 年期与 10 年期美债利差收窄到约 18 个基点。没有查到 12/18 当周完整的宏观数据。
-  [neutral/low] 量子升级进度与监管动态：CryptoQuant 认为抗量子升级可能需要整个 2027 年甚至更久，已有 83 家加密公司加入后量子安全合作（The Block，12/10）；BIP-360/361 草案计划在 2027 年 1 月底前完成。CFTC 主席表示还会出台更多加密规则。本周没有新的重大负面事件。
-  [bullish/low] 情绪极度恐惧，但在缓慢回升：恐惧贪婪指数从 12/11 的 5 回升到 12/21 的 14，仍属于极度恐惧，已经持续三周。
+  [bearish/high] 趋势：底部反弹，但仍深处下跌模式：12/27 收盘 49,282，7 日 +6.1%，30 日 -17.8%；比 200 日均线（68,380）低 28%，50 日均线 55,611。12/25 盘中最高约 50,681，没能站稳 5 万，一夜之间从 50,106 跌到 48,705（CryptoTimes、BBN Times）。12 月累计仍下跌约 17%。
+  [neutral/medium] ETF：节假日周小幅净流入：截至 12/24 的四个交易日净流入约 760 万美元：周一、周二合计流出约 2.94 亿，12/24 流入 2.817 亿，其中 FBTC +1.41 亿、IBIT +1.36 亿（Cryptopolitan、EconoTimes）。bitbo 近 5 个交易日合计 -1.32 亿。12 月至今净流出约 17 亿（SoSoValue）。
+  [neutral/medium] 衍生品：杠杆回升，圣诞期权到期已过：Hyperliquid 持仓量从 45,027 BTC 升到 51,507 BTC（约 25.4 亿美元）；资金费率 1 日年化 10.3%，7 日年化 9.2%，回到约 11% 的基准附近。12/25 约 92–104 亿美元的期权到期，最大痛点在 6–7 万，远高于现价；当天空头爆仓约 3.43 亿美元（CryptoTimes）。
+  [neutral/medium] 链上：MVRV 回到 1 附近，活跃度下降：Coin Metrics 12/26 的 MVRV 为 0.997（12/5 低点 0.827），市值重新回到全网持币成本附近。7 日活跃地址 57.7 万，明显低于 30 日均值 67.3 万，节假日交投清淡。稳定币总量 2,792 亿，30 天 -0.8%。
+  [bearish/medium] 宏观：美联储偏鹰：12 月点阵图中 2027 年中位数上调 50 个基点，市场预计 2027 年初前还有约两次 25 基点的加息（Raymond James、Advisor Perspectives）。10 年期美债一度超过 4.7%；3 个月美债收益率 4.34%。高盛资管预计加息周期较浅，2027 年底 10 年期回落到 4.6%。
+  [neutral/low] 事件：本周没有重大新事件：未能获取 12/21–12/27 期间的重大监管或安全事件；量子升级仍按计划推进，BIP-360/361 草案计划在 2027 年 1 月底前完成。
+  [bullish/low] 情绪：极度恐惧持续四周：恐惧贪婪指数 12/25–12/28 在 13–16，仍属于极度恐惧；反弹期间情绪没有跟着改善（BBN Times 称“极度恐惧持续的时间比圣诞反弹更长”）。
 主要风险:
-  - 下行：ETF 持续流出叠加圣诞前后流动性变差，跌破 4.08 万后可能下探 3.5–3.8 万。
-  - 上行（踏空）：MVRV<1、情绪极端、杠杆低，出现空头回补时 15% 的仓位跟不上。
+  - 下行：节假日后流动性恢复，ETF 如果重新流出、反弹失败，价格可能回测 4.25 万或 4.08 万。
+  - 上行（踏空）：如果收盘站上 5.2 万，杠杆回升可能推动空头回补加速，15% 的仓位会跟不上。
 改变决定的条件:
   - 收盘站上 52,000，且 ETF 连续 3 天净流入：回到 25%–30%。
   - 收盘站上 60,000：回到 40% 左右。
   - 收盘跌破 40,000，或出现针对 BTC 签名算法的实际攻击报告：降到 5%–10%。
-  - MVRV 回升到 1 以上，且 ETF 连续两周净流入：考虑逐步加仓。
+  - MVRV 稳定在 1 以上，且 ETF 连续两周净流入：考虑逐步加仓。
 建议 7 天后重新评估
 本次由 Claude Code 定时任务决策（使用订阅额度，无 API 费用）
 护栏调整:
   ! 变化 +0 个百分点小于 10，维持 15%
 参考来源:
-  - Bitcoin Price $46,600: Needs $47,601 for a Green Week (FinanceFeeds) https://financefeeds.com/bitcoin-price-46600-sunday-needs-47601-for-green-week-etf-outflows-end-bull-51000-bear-42500/
-  - Bitcoin Fell to $46,397 as Traders Priced in More Fed Rate Increases (Archyde) https://www.archyde.com/bitcoin-fell-46-397-traders-priced-federal-reserve-rate/
-  - Bitcoin Derivatives Traders Face a $12 Billion Christmas Reckoning (Bitcoin.com) https://news.bitcoin.com/market-updates/bitcoin-derivatives-traders-face-a-12-billion-christmas-reckoning
-  - Crypto ETFs Record $291 Million in Outflows as Bitcoin Funds Lose Over $1 Billion in Five Sessions (FinanceFeeds) https://financefeeds.com/crypto-etfs-record-291-million-in-outflows-as-bitcoin-funds-lose-over-1-billion-in-five-sessions/
-  - Bitcoin ETFs bleed $1.15 billion in six days (CryptoSlate) https://cryptoslate.com/bitcoin-etfs-bleed-1-15-billion-in-six-days-as-ethereum-attracts-fresh-capital/
-  - Weekly Market Performance — December 11, 2026 (LPL) https://www.lpl.com/research/blog/weekly-market-performance-december-11-2026.html
-  - Stocks settle sharply lower on tech (Yahoo Finance) https://finance.yahoo.com/news/stocks-settle-sharply-lower-tech-213806648.html
-  - CryptoQuant: quantum upgrade 2027 or longer; 83 crypto firms on post-quantum security (The Block) https://theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114
+  - Bitcoin Price Today: BTC Retakes $50K on Christmas Day, Wiping Out $343M in Bearish Bets (CryptoTimes) https://www.cryptotimes.io/2026/12/25/bitcoin-price-today-btc-retakes-50k-on-christmas-day-wiping-out-343m-in-bearish-bets/
+  - Bitcoin Price Today: BTC Slips Back to $49,000 as Extreme Fear Outlasts the Christmas Rally (BBN Times) https://www.bbntimes.com/financial/bitcoin-price-today-btc-slips-back-to-49-000-as-extreme-fear-outlasts-the-christmas-rally
+  - Bitcoin ETFs finish holiday week in the green after $282M inflow (Cryptopolitan) https://www.cryptopolitan.com/bitcoin-etfs-holiday-week-green-282m-inflow/
+  - U.S. Bitcoin ETFs Finish Holiday Week With $7.6 Million Net Inflow (EconoTimes) https://econotimes.com/U-S-Bitcoin-ETFs-Finish-Holiday-Week-With-7-6-Million-Net-Inflow-1789985
+  - Bitcoin trades on Christmas Day while US markets are shut, and $9bn of options expire (investingLive) https://investinglive.com/cryptocurrency/bitcoin-trades-on-christmas-day-while-us-markets-are-shut-and-9bn-of-options-expire/
+  - The Fed's renewed inflation fight reaches peak hawkishness (Advisor Perspectives) https://www.advisorperspectives.com/commentaries/2026/12/15/five-questions-facing-investors-federal-reserves-rate-hike?topic=income
+  - Goldman Sachs sees a shallow Fed hiking cycle and 10-year Treasuries easing to 4.6% by end-2027 (investingLive) https://investinglive.com/central-banks/goldman-sachs-sees-a-shallow-fed-hiking-cycle-and-10-year-treasuries-easing-to-4-6-by-end-2027

@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T07:21:03+00:00",
-  "as_of_close_utc": "2026-12-29",
-  "price": 48023.0,
+  "generated_at": "2026-12-31T06:07:44+00:00",
+  "as_of_close_utc": "2026-12-30",
+  "price": 49944.1,
   "price_source": "kraken XBTUSD 1d",
   "plan_b": {
     "mode": "DOWN",
     "mode_since": "2026-11-13",
     "switched_today": false,
     "target_pct": 50.0,
-    "sma": 68171.36,
-    "upper": 70216.5,
-    "lower": 66126.22,
-    "distance_to_switch": 0.462143,
+    "sma": 68099.06,
+    "upper": 70142.04,
+    "lower": 66056.09,
+    "distance_to_switch": 0.404411,
     "params": {
       "core": 0.5,
       "sma_days": 200,
@@ -29,7 +29,7 @@
     "decided_at": "2026-12-28T01:15:20+00:00",
     "confidence": "low",
     "stance": "维持 15%。BTC 在圣诞期间反弹，12/25 一度站上 5 万（最高约 50,681），之后回落，12/27 收盘 49,282，7 日 +6.1%。上周设的条件都没有触发：没有收盘站上 5.2 万，ETF 也没有连续 3 天净流入。反弹发生在节假日流动性很薄的时候，持续性存疑；美联储仍偏鹰，趋势依然很弱。继续等待更明确的信号。",
-    "age_days": 3,
+    "age_days": 4,
     "stale": false
   }
 }
